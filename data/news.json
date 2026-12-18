@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:34:12.009161+09:00",
-  "item_count": 1310,
+  "updated_at": "2026-12-19T02:15:04.394295+09:00",
+  "item_count": 1353,
   "collection_policy": "RSS metadata only; article pages are not crawled",
   "universities": [
     "이화여자대학교",
@@ -15,15 +15,1407 @@
   ],
   "failures": [
     {
-      "source": "동아일보",
-      "error": "URLError: <urlopen error timed out>"
-    },
-    {
       "source": "숭대시보",
       "error": "ParseError: not well-formed (invalid token): line 161, column 20"
     }
   ],
   "items": [
+    {
+      "title": "고려대 ‘曺 탄핵 규탄 시위’ 간식에 비아냥댄 민주당…정민철 “민주주의 매수?”",
+      "url": "https://www.mk.co.kr/news/society/12238155",
+      "summary": "더불어민주당에 몸담았던 인사들이 잇따라 고려대 총학생회가 소집한 조희대 대법원장 탄핵 규탄 학생총회를 비난했다. 총학생회가 학생들에게 간식을 제공한 부분을 꼬집으며 과거 금품 살포..",
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.794bd61e1ced473a97518eb975db6044_R.png",
+      "source": "매일경제",
+      "published_at": "2026-12-18T23:02:44+00:00",
+      "matched_query": "",
+      "feed": "매일경제",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "e09d877e4ba97497dfc5",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:31.518907+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "제 49대 총학생회장단 선거...오는 11월 17일부터 이틀간 본투표 진행",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2454",
+      "summary": "‘이룸’ 선거운동본부 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)가 2027학년도 한국체육대학교 제49대 총학생회장단 선거에 단독 입후보했다. 올해 비상대책위원회(이하 비대위)가 학생 자치를 맡아 온 가운데, 두 후보에게 출마를 결심한 이유와 다시 세우고 싶은 총학생회의 모습을 물었다.서로 다른 경험, 총학생회 재출범을 향한 결심2022년 총학생회 대외협력국원과 2024년 학생복지국원으로 활동한 김상민 정후보는 “그 경험을 바탕으로 기존 총학생회가 쌓아 온 좋은 전통은 이어 가고, 부족했던 부분은 개선해 나가고 싶다",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192339+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "bf02d0c3a1155c827dd3",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:15:03.193218+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[KNSB NEWS] 2026학년도 10월 월간 뉴스",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2456",
+      "summary": "[제49대 총학생회장단 선거]“한국체육대학교 총학생회 선거시행세칙에 따라 온라인 투표 방식 의결 ···”[한국체대X용인대: 2026 한용전]“최종 스코어 3:2 용인대 우승···”[제107회 전국체육대회]“나고야·아이치 AG 은 김민성, 장동환 이번 대회 금···”아나운서_ 김태희기자_ 최정인 최세영 김민서영상_ 이우진",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192307+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "6e2829d198f684c969f7",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:15:03.193174+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2027학년도 총학생회장단 후보자 공청회 기조연설 전문",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2469",
+      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)가 주최한 2027학년도 총학생회장단 후보자 공청회(이하 공청회)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 열렸다.선거운동본부 ‘이룸’의 김상민 총학생회장 후보(스포츠산업 22)와 김민석 부총학생회장 후보(체육 24)는 기조연설에서 문화·복지·시설·소통·교육 5개 분야 20개 공약을 발표했다. 공청회에는 중선관위 위원과 학우들이 참석했다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 본지는 이날 기조연설 전문을",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192194+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "3d70e19b3761651cb50b",
+      "category": "복지·문화",
+      "collected_at": "2026-12-18T17:15:03.193067+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2027학년도 총학생회장단 후보자 공청회 사전 질의응답",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2470",
+      "summary": "제6대 중앙선거관리위원회(위원장 이하윤, 이하 중선관위)가 주최한 2027학년도 총학생회장단 후보자 공청회(이하 공청회)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 열렸다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 공청회에는 총학생회장단 후보 ‘이룸’의 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)를 포함해 중선관위와 학우들이 참석했다.이 기사는 공청회 사전 질의응답 내용을 싣는다. 중선관위는 10월 27일~11월 4일 우리 대학 재학생에게서 구글",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192180+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "ef03722bb861eed8e7ca",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:15:03.193038+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2027학년도 총학생회장단 후보 ‘이룸’, 공청회 현장 질문에 답하다",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2471",
+      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 2027학년도 총학생회장단 후보자 공청회(이하 공청회)를 열었다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 공청회에는 총학생회장단 후보 ‘이룸’의 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24), 중선관위 위원, 학우들이 참석했다.현장 질의응답에서 나온 학우들의 질문과 후보자들의 답변을 정리했다.▷독자 편의를 위해 발언 일부를 삭제·편집했습니다. 공청회",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192165+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "257afa44695bda854ad4",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:15:03.192988+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "공약 실현 가능성부터 형평성까지... ‘이룸’ 공청회서 검증 이어져",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2472",
+      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)는 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 2027학년도 제 49대 총학생회장단 후보자 공청회를 열었다. 학우들은 ‘이룸’ 선거운동본부 공약의 실현 가능성과 민간기업 협력의 형평성을 물었다. 공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 이어졌다.기조연설에서 ‘이룸’ 선거운동본부 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)는 ‘함께하는 오늘에서 이루는 내일로’라는 슬로건 아래 ▲문화 ▲복지 ▲시설 ▲소통",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192150+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "d770d34c9e518a49fcb1",
+      "category": "복지·문화",
+      "collected_at": "2026-12-18T17:15:03.192959+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "‘이룸’ 당선인 “작은 약속도 가볍게 여기지 않겠다”",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2479",
+      "summary": "제49대 총학생회장단 ‘이룸’의 김상민 총학생회장 당선인(스포츠산업 22)과 김민석 부총학생회장 당선인(체육 24)이 “작은 약속도 가볍게 여기지 않겠다”며 공약 실천을 다짐했다. 두 당선인은 11월 17일~18일 치러진 선거에 단독 출마해 찬성률 93.19%로 당선됐다.김상민 당선인은 “당선은 끝이 아니라 이제부터 시작될 약속의 첫 단계라고 생각합니다. 학우 여러분의 목소리에 귀 기울이고 작은 약속도 가볍게 여기지 않겠습니다”라고 말했다. 이어 선거에 참여한 학우들과 선거운동본부원들에게 감사의 뜻을 전했다. 김상민 당선인은 이번",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.192071+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "5f2270201fcfc842f993",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:15:03.192877+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "총학생회, 2027년 ‘천원의 아침밥’ 사업 신청",
+      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2493",
+      "summary": "제49대 총학생회 ‘이룸’과 대학본부가 12월 10일 농림축산식품부의 2027년도 ‘천원의 아침밥’ 사업에 참여 신청서를 냈다. 이른 아침 수업을 듣는 학우와 행복관에 사는 학우의 아침 식사를 돕기 위해서다. 선정 결과는 12월 중 나올 예정이어서 시행 여부는 아직 정해지지 않았다.총학생회에 따르면 이날 열린 협의에는 문원재 총장과 훈련처장, 입시학생팀장, 담당 교직원, 총학생회장단이 참석했다. 총학생회장단이 사업의 필요성과 운영 방안을 설명했고, 총장이 동의해 같은 날 신청서를 제출했다.총학생회가 제안한 운영안은 외부 식품업체에서",
+      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
+      "source": "KNSU 미디어",
+      "published_at": "2026-12-18T17:15:03.191884+00:00",
+      "matched_query": "",
+      "feed": "KNSU 미디어",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "한국체육대학교"
+      ],
+      "id": "28b7657c29635d1fdcb0",
+      "category": "등록금·교육",
+      "collected_at": "2026-12-18T17:15:03.192760+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "우리라는 별들이 만나 빛나는 ‘NOVA’··· 백마대동제 9월말 열린다",
+      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21142",
+      "summary": "우리 학교 백마대동제 ‘ACCESSIO: NOVA’가 오는 9월 29일과 30일 이틀간 학군단 운동장 일대에서 열린다. 올해 대동제는 예년과 다른 여건 속에서 추진되고 있다. 축제준비위원회(이하 축준위)는 디지털융합혁신파크 건설로 남부운동장 사용이 제한되고 총학생회 비상대책위원회(이하 비대위) 체제가 이어지는 상황 속에서 대동제를 준비하고 있다. 충대신문이 축준위 관계자를 만나 올해 대동제의 준비 과정과 그 과정에서 달라진 점, 그리고 축제의 방향에 대해 들어봤다. 올해 대동제 준비 과정에서 가장 크게 체감될 변화는 행사 장소다.",
+      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
+      "source": "충대신문",
+      "published_at": "2026-12-18T17:14:58.036827+00:00",
+      "matched_query": "",
+      "feed": "충대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "충남대학교"
+      ],
+      "id": "2144e56c407d23f76336",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:58.037731+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "1년 만의 전체학생대표자회의, 학생사회 차원 통합 대응 방안 논의",
+      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21166",
+      "summary": "지난 9월 16일 경상대학 김정규홀에서 2026학년도 제1차 전체학생대표자회의(이하 전학대회)가 열렸다. 이번 전학대회에는 중앙운영위원과 상임위원을 비롯한 단과대학 및 학과 학생대표자 등이 참석했다. 전학대회는 사전 등록한 대표자 201명 중 141명이 출석해 개회 정족수를 충족했으며, 우리 학교가 추진 중인 국립공주대와의 통합 경과를 공유하고 공동 대응 방안을 논의했다. 이번 전학대회는 지난해 7월 16일 이후 약 1년 만에 열렸다. 당시 전학대회에서도 국립공주대와의 통합 문제가 논의됐으나 개회 정족수를 충족하지 못했다. 전학대회",
+      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
+      "source": "충대신문",
+      "published_at": "2026-12-18T17:14:58.036467+00:00",
+      "matched_query": "",
+      "feed": "충대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "충남대학교"
+      ],
+      "id": "0e89daa2a91c24bbc584",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:58.037360+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "‘무산’의 악순환 끊을까, 변화된 세칙 속 2027 총선거 시작",
+      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21201",
+      "summary": "지난 10월 27일 제57대 온리 총대의원회의 중앙선거관리위원회 구성 공고를 시작으로 총학생회 회장단을 비롯한 학생자치기구 총선거가 시작됐다. 특히 이번 선거는 선거시행세칙 개정 등 변경 사항이 적용된 가운데 실시된다. 11월 16일부터 22일까지 선거 운동이 이뤄졌으며, 23일부터 본투표가 진행된다. 제57대 총학생회 선거 무산 이후 처음으로 실시되는 총선거인 만큼, 그 결과에 학내 관심이 쏠리고 있다. 총선거는 선거 공고 이후 후보자 등록, 참모장 연석회의와 정책토론회, 선거 운동을 거쳐 투표로 마무리된다. 총학생회 회장단 선거",
+      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
+      "source": "충대신문",
+      "published_at": "2026-12-18T17:14:58.036077+00:00",
+      "matched_query": "",
+      "feed": "충대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "충남대학교"
+      ],
+      "id": "7c8dd41e89d4ae360667",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:58.036951+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2026년 2학기 전체학생총회 개회... 회칙 개정안 3건 모두 가결",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14816",
+      "summary": "지난달 21일 우리대학 대강당에서 2학기 전체학생총회(이하 학생총회)가 개회됐다. 이번 학생총회에서는 △세칙 및 규칙의 자구 수정 절차 신설 △정·부 감사위원장 피선거권 관련 규정 정비 △인용 조항 오류 수정 총 세 건의 개정안이 모두 가결됐다. 총회는 「민중서울시립대학교 총학생회칙」 제19조에 따라 소집되며 「학생총회 의사진행에 대한 기본세칙」 제8조에 따라 서면동의안과 현장 참여를 합해 전체 재학생 10분의 1 이상인 841명 이상의 참여가 필요하고 그중 재학생 25분의 1 이상인 337명 이상의 현장 참여가 필요하다. 이번 학",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128575+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "969144e9917887112a9e",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:55.129524+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "“학생표 5.6% 반영은 부족해”… 제11대 총장 선거 앞두고 반영 비율 조정 논의",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14817",
+      "summary": "제11대 서울시립대학교 총장후보자 선거(이하 총장 선거)를 앞두고 중앙운영위원회가 총장 선거 내 학생 투표 반영 비율을 현행 5.6%에서 10%로 상향해야 한다는 공식 입장을 확정하며 본격적인 행보에 나섰다. 대학의 수장 ‘총장’, 법적 선출 근거와 행정적 의미총장은 단순한 행정 수장을 넘어 △교육 철학 △연구 환경 △캠퍼스 인프라 발전 방향 △학사제도 △학생 복지 등을 총괄하는 책임을 갖는다. 특히 우리대학은 서울특별시가 설립·운영하는 국내 유일의 시립 고등교육기관으로서 총장의 리더십과 행정 역량이 대학의 위상과 직결된다. 총장",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128558+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "4b490eea310acabb135a",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:55.129494+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2027 학생자치기구 정기선거 막 올라... 총학생회는 2파전 경선 구도",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14821",
+      "summary": "2027학년도 학생자치기구 정기선거(이하 정기선거)가 본격화되며 지난 28일부터 각 입후보 선거운동본부(이하 선본)의 선거운동이 시작됐다. 이번 정기선거에는 △총학생회(이하 총학) △경영대 △공과대 △자과대 △자융대 △정경대 △예체대 △인융대 총 9개 선본이 입후보했으며 △감사위 △도과대 △인문대는 후보 불출마로 선거가 무산됐다.총학 2파전 경선, 3년 만에 성사돼이번 제63대 총학 선거는 지난 2024학년도 정기선거 이후 약 3년 만에 경선으로 치러진다(▶참고기사: 제792호 1면 「2024학년도 학생자치기구 결정 “성원에 잊지",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128491+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "a3a99e1863a66ed86424",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:55.129418+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "개회 인원과 표결 참여 인원 사이 간극... 전체학생총회 의결 절차의 과제",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14833",
+      "summary": "‘정족수 너머의 학생총회’: 개회와 의결의 간극을 묻다[정족수 너머의 학생총회-①]학생사회 최고 의결기구인 전체학생총회가 개회정족수를 채우는 데 그치면서 실질적인 의결과 숙의가 충분히 이뤄지지 못하고 있다. 서울시립대신문은 2026년 2학기 전체학생총회에서 드러난 개회 인원과 현장 표결 수의 간극을 계기로 최근 3년(6개 학기) 대의원회 회의록과 총학생회칙·기본세칙, 타 대학 사례를 짚어봤다. 형식적인 정족수 충족을 넘어 학우들의 뜻이 온전히 반영되는 학생총회 의결 구조를 모색한다.지난 9월 21일 우리대학 대강당에서 열린 2026",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128319+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "d4e8247330650be9293d",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:55.129267+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "17개 안건 중 11건 합의 도출... 2026 교학협의회 마무리",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14834",
+      "summary": "지난 11일 대학본부 7층 대회의실에서 2026 교학협의회가 개최됐다. 제 62대 총학생회(이하 총학)가 발의한 17개 안건은 △수용 7건 △일부수용 4건 △장기검토 4건 △수용불가 2건으로 마무리됐다.'학점취소제' 다음해 1학기 도입... 톡학생증 재도입·시설 개선 확정이번 교학협의회에는 이찬민 총학생회장과 단과대 회장단 등 학생대표 14명과 대학본부 관계자가 참석했다. 원용걸 총장은 \"우리대학 학생 만족도가 타 대학에 비해 월등히 높고 매년 증가하는 추세\"라며 \"만족도가 100%에 미치지 못하는 부분을 논의해 더 높일 방향을 찾",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128303+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "4a582bf3e4f6dad27abd",
+      "category": "복지·문화",
+      "collected_at": "2026-12-18T17:14:55.129237+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "2027학년도 학생자치기구 정기선거 막 내려",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14835",
+      "summary": "2027학년도 학생자치기구 정기선거가 지난 9일부터 12일까지 진행됐다. 2파전 경선으로 치러진 제63대 총학생회(이하 총학)선거에서는 기호 2번 ‘찬란’이 유효투표의 약 66.4%를 얻어 승리를 거뒀으며 단일 후보가 출마한 7개 단과대 역시 개표 정족수와 과반 찬성을 충족해 당선됐다. 반면 △감사위 △도과대 △인문대는 후보 불출마로 선거가 무산됐다.총학 경선 ‘찬란’ 38.6%p 격차 승리, 연장 투표 거친 3개 단과대도 당선이번 제63대 총학 선거 최종 투표율은 24.56%로 유권자 8220명 중 2019명이 투표했다. 기호 2",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128287+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "50986521de36f2df5faa",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:55.129207+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "서면동의안 비중 높은 의결 구조, 숙의 살아있는 학생총회 되려면",
+      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14842",
+      "summary": "‘정족수 너머의 학생총회’: 개회와 의결의 간극을 묻다[정족수 너머의 학생총회-②]학생사회 최고 의결기구인 전체학생총회가 개회정족수를 채우는 데 그치면서 실질적인 의결과 숙의가 충분히 이뤄지지 못하고 있다. 서울시립대신문은 2026년 2학기 전체학생총회에서 드러난 개회 인원과 현장 표결 수의 간극을 계기로 최근 3년(6개 학기) 대의원회 회의록과 총학생회칙·기본세칙, 타 대학 사례를 짚어봤다. 형식적인 정족수 충족을 넘어 학우들의 뜻이 온전히 반영되는 학생총회 의결 구조를 모색한다. 지난 9월 열린 2026년 2학기 전체학생총회(이",
+      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
+      "source": "서울시립대신문",
+      "published_at": "2026-12-18T17:14:55.128188+00:00",
+      "matched_query": "",
+      "feed": "서울시립대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "93a08b0ec558a237d1fe",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:55.129098+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "7년째 빈 원생회, 올해도 선거는 왜 안 열렸나",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39824",
+      "summary": "우리 대학 기숙사 학생 자치기구인 대학생활원 원생회가 7년째 공석인 가운데 올해도 정기선거가 열리지 않았다. 원생회가 없어 선거를 치러야 하는데, 정작 원생회가 없으면 선거를 열 수 없도록 회칙이 짜여 있는 것으로 드러났다. 대학생활원은 취재가 시작되자 이를 바로잡겠다며 내년 3월 보궐선거를 추진하겠다고 밝혔다.26일 대학생활원은 올해 11월에 열었어야 할 원생회 선거를 추진하지 않았다고 밝혔다. 원생회칙 제35조는 원생회장 선거를 임기 전년도 11월 중에 실시하되, 부득이한 경우 시기를 바꿀 수 있도록 정하고 있다.■원생회 없인",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053901+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "7e59619bee1b27956a15",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:52.054722+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 총학 선거 5년 연속 투표 연장",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39865",
+      "summary": "우리 대학 2027학년도 총학생회 및 단과대학 학생회 선거가 개표 요건인 투표율 50%를 넘기지 못해 투표 기간이 하루 연장됐다. 투표 기간 연장은 5년 연속이다.오늘(26일) 우리 대학 학생회 선거 온라인투표시스템에 따르면, 지난 24일부터 사흘간 진행된 투표에서 총학생회 투표율은 48.65%(오후 7시 기준)에 그쳤다. 단과대학 학생회 선거에서도 △간호대학 △경영대학 △경제통상대학 △공과대학 등에서 과반을 채우지 못했다. 개표 요건을 넘기지 못한 단위는 모두 8개다.우리 대학 중앙선거관리위원회(중선관위)는 오늘 오후 7시 총학생",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053847+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "e5ec428a1724871441f8",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:52.054655+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 2027 총학생회, 전진 이끈다",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39873",
+      "summary": "제59대 총학생회장단 선거에서 단독 출마한 기호 1번 ‘전진’ 선거운동본부(선본)가 당선됐다. 투표율 미달로 투표 기간을 하루 연장한 끝에 과반 투표율을 채웠다.(사진)오늘(27일) 우리 대학 중앙선거관리위원회(중선관위)에 따르면 지난 24일부터 27일까지 나흘간 진행된 이번 선거에서 유권자 19,152명 중 10,174명이 투표해 53.12%의 투표율을 기록했다. 정후보 장문석(사회학, 22), 부후보 설윤(경제학, 21)으로 구성된 ‘전진’ 선본은 찬성 7574표(득표율 74.4%)를 얻어 내년 총학생회장단으로 활동하게 됐다.이",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053735+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "ab9e9ae4f7aa23c1871b",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:52.054542+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "'몰래 촬영' 징계 덮은 중선관위·후보들, 당선 직후 드러나",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39887",
+      "summary": "제59대 총학생회장단 선거에서 기호 2번 ‘P:AGE’ 선거운동본부(선본)가 상대 선본 사무실을 몰래 촬영해 ‘선본 해산’ 조치에 해당하는 경고 3회를 받았지만, 중앙선거관리위원회(중선관위)가 이를 자진사퇴로 처리하고 양측 후보와 함께 숨긴 사실이 뒤늦게 드러났다. 당초 은폐 결정에 동의했던 기호 1번 ‘전진’ 선본은 이후 몰래 촬영된 사무실 내부 정보가 자신들을 겨냥한 정치적 의혹 제기에 활용됐다고 의심하면서 당선 직후 관련 사실을 공개했다.",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053704+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "a9f8d4d8b9dd4b540a3d",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:52.054499+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "부후보 없어 대학원 총학 선거 연기",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39893",
+      "summary": "우리 대학 2027학년도 일반대학원 총학생회 선거가 후보자 등록 요건을 채우지 못해 열흘 넘게 연기됐다. 대학원 총학생회 선거 일정에 차질이 생긴 것은 2022·2023학년도에 이어 세 번째다.",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053475+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "480a05f8c802bda0a338",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:52.054271+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "부산대 총학 “삼권분립 수호해야”",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39926",
+      "summary": "우리 대학 총학생회 중앙운영위원회(이하 중운위)가 헌정사상 처음으로 가결된 대법원장 탄핵소추안과 관련해 삼권분립 수호를 촉구하는 성명을 발표했다. 중운위는 국회와 사법부, 헌법재판소 등 모든 국가기관에 헌법이 정한 본분으로 돌아갈 것을 요구했다.",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053238+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "9bb3d21e0031d5c295d9",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:52.054049+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "탄핵 두고 엇갈린 부산대 학생사회··· ‘의견 물었나’",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39936",
+      "summary": "대법원장 탄핵소추를 두고 우리 대학 학생 사회의 목소리가 엇갈리고 있다. 총학생회 성명과 정문 앞 시국선언이 각각 다른 입장을 낸 가운데, 양쪽 모두를 향해 학생 의견을 대변하지 못한다는 비판이 나온다.",
+      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
+      "source": "채널PNU",
+      "published_at": "2026-12-18T17:14:52.053186+00:00",
+      "matched_query": "",
+      "feed": "채널PNU",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "부산대학교"
+      ],
+      "id": "a7233c55f6ecbf16861d",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-18T17:14:52.054007+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "투명성·소통 내세운 세종총학 ‘FLOW’, 학내 시선은",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51919",
+      "summary": "기존 공약 잇고 학내 소통 강화오송역 셔틀·응시료 지원 등 추진“실효성 따져 학생 체감 높여야” 7년 만에 경선으로 치러진 제39대 세종총학생회장 선거에서 선거운동본부(이하 ‘선본’) ‘FLOW(정후보=주서린)’가 83표차로 당선됐다. 세종총학생회장 당선자 주서린(공정대 통일외교23) 씨는 “쉽지 않은 경선이었던 만큼 학우분들이 믿어주신 대로 공약을 성실히 이행하겠다”고 밝혔다. 새 학생회 출범을 앞두고 세종캠 학생들에게 주요 공약에 대한 견해와 차기 학생회에 바라는 점을 물었다.선본 ‘FLOW’는 명절 귀향버스 정례화와 오송역 직",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930961+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "a1974f947648ba0d6651",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931967+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "세종총학 선본 ‘FLOW’ 당선 … 3개 단과대도 새 학생회 출범",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51921",
+      "summary": "총학 최종 투표율 43.3% 기록경선서 83표차로 ‘FLOW’ 승리단과대 단독 출마 선본 모두 당선 세종총학생회 중앙선거관리위원회(위원장=서예원)가 주관한 세종캠퍼스 총학생회장단 및 단과대학 학생회 선거가 23일부터 25일까지 3일간 진행됐다. 총학생회장단 선거에서는 선거운동본부(이하 ‘선본’) ‘FLOW(정후보=주서린)’가 당선됐으며 과기대·글비대·공정대에서도 각각 당선자가 나왔다.올해 제39대 세종총학생회장 선거의 최종 투표율은 43.3%로, 개표 가능 투표율 37%를 넘었다. 선본 ‘FLOW’는 전체 2803표 중 1339표(",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930864+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "5c8212300cdfdb0ac1a2",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931862+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[석탑춘추] 집(集)",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51946",
+      "summary": "○… 서울총학생회장단 선거가 또다시 무산됐소. 올해 3월과 마찬가지로 세칙을 위반해 후보 자격이 박탈됐다니, 호형들을 대표하겠다는 이들이 규정 숙지에 너무 소홀했던 건 아닌가 싶소. 허나 호형들이 표 한 장 못던졌는데, 후보자가 번번이 규칙에 발목 잡혀 낙마하는 모양새도 퍽 우습소. 이러다 두꺼운 규정집에 겁먹어 출마를 망설이는 호형들이 생길까 걱정이오. 다음에 도전장을 내밀 호형은 공약집 못지않게 규정집에도 공을 들여야겠구려. ○… 세종캠에서는 7년 만의 경선 끝에 새 총학생회장단이 선출됐소. 전임은 셔틀버스 노선 확충에 실패했는",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930585+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "d06d743322ead3e356b8",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931596+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[사설] 총장 선출에 학생 몫 늘려야",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51960",
+      "summary": "캠퍼스가 총장 뽑기에 한창이다. 24일 교수의회 예비심사 전임교원 투표로 10명의 예비 후보 중 6명이 본선에 올랐다. 다음 달이면 총장후보자추천위원회(총추위)가 이들 중 3명을 추리고, 이후 법인 이사회가 1명을 골라 차기 총장으로 선임하면 제22대 총장이 탄생한다.총장직에는 교원 임용과 예산 편성, 학사 운영까지 대학의 막대한 권한이 부여된다. 하지만 학생들은 놀랍도록 무관심한 태도로 일관하고, 총장 선거가 진행 중이라는 사실조차 모르는 이도 허다하다. 심지어 서울총학의 총장선거대응위원회 SNS 계정 팔로워 수는 70명 남짓으로",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930420+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "17fcd20863e998db36b7",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931426+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "학생 검증대 앞에 선 총장 후보 6인 … 기숙사는? 등록금은?",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51986",
+      "summary": "계열별 교원 격차 해결에 입 모았지만임기 내 등록금 동결 약속은 없어10일부터 이틀간 서울캠 학생 투표 제22대 총장선거 후보자 학생 간담회가 서울총학 중앙비상대책위원회(위원장=이지민, 이하 ‘중비대위’)와 일반대학원 총학생회(회장=조은영, 이하 ‘원총’) 주최로 7일 18시 고려대 서울캠퍼스 백주년기념삼성관 국제원격회의실에서 열렸다. 간담회는 후보자 기조 발언 이후 △공통 주제별 후보자 발언 △학생 총장후보자추천위원 질의 △학내 언론사 질의 △현장 질의 순으로 진행됐다.간담회에서는 교원 임용에서의 계열별 격차 문제가 주요하게 다뤄",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930341+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "43a09aa5e0cb56f96d85",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931331+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 고려대 총장 선거 학생 투표 상위 3인에 김동원·정승환·유병현",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51990",
+      "summary": "어제(10일)부터 이틀간 열린 제22대 고려대 총장 선거 서울캠 학생 투표 결과 김동원·정승환·유병현 후보자(득표순)가 상위 3인으로 선정됐다. 개표는 오늘(11일) 오후 10시 30분부터 서울캠퍼스 한투스퀘어 학생회관 총학생회실에서 진행됐다. 김동원 후보자가 전체 4789표 중 1546표(32.28%)를 얻어 1위를 차지했고, 정승환 후보자(17.5%), 유병현 후보자(16.04%), 김세용 후보자(14.85%), 박종훈 후보자(12.3%), 김재욱 후보자(7.04%)가 뒤를 이었다. 최종 투표율은 16.73%를 기록했다.",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930324+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "5b12b6196317e0a40d83",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931300+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 서울총학, 대법원장 탄핵소추안 가결에 17일 학생총회 연다",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51992",
+      "summary": "학생총회가 오는 17일 오후 6시 30분 고려대 서울캠퍼스 중앙광장에서 열린다. 안건으론 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’, ‘결의 안건의 결과에 따른 후속 행동의 전반적 사항을 중앙운영위원회로 위임하는 것에 관한 건’이 상정된다.제22차 서울총학생회 중앙비상대책위원회(위원장=이지민) 임시 회의에서 ‘긴급한 사항에 따른 학생총회 소집에 관한 건’이 만장일치로 가결됐다. 대표 소집 요구인 임영웅(사범대 국교21) 씨가 지난 11일부터 15일까지 주도한 학생총회 소집 연서명에 학부생 758명이 참여했으며, 이 중",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930309+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "a94a26a9e93c3b502e97",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:48.931271+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "서울총학, 2년만에 학생총회 소집 … 2000명 넘어야 개의",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51998",
+      "summary": "고려대 서울총학생회 중앙비상대책위원회(위원장=이지민)가 오늘(17일) 오후 6시 30분 고려대 서울캠퍼스 중앙광장에서 학생총회(의장=이지민)를 소집했다. 조희대 대법원장 탄핵소추안 통과에 대한 학생 사회의 입장과 후속 대응을 논의하기 위해서다. 학부생 연서명에 따른 학생총회 소집은 15년 만이다. 학생총회가 열리기 위해서는 학부생 2000명 이상이 출석해야 하며, 참석자 과반이 찬성해야 안건이 통과된다. 총회 개의 시 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’, ‘결의 안건의 결과에 따른 후속 행동의 전반적인 사항을",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930276+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "5a6a8dac7125a73bd493",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931223+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "학생총회 개의는 아직",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52000",
+      "summary": "고려대 서울캠퍼스 중앙광장에서 학생들이 학생총회 개의를 기다리고 있는 모습. 오후 8시 30분 기준 출석 인원은 773명으로 개의까지 1227명이 더 필요한 상황이다. 회의진행세칙에 따라 공고된 회의 시작 시각으로부터 2시간이 지나도록 개의 정족수가 충족되지 않아 의사조정위원회(의장=이지민)가 열렸다. 의사조정위원회는 오후 10시 30분까지 정족수 충족을 기다린 뒤 학생총회 개의 여부를 재논의하기로 했다.",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930259+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "d1b51518e3e0ff5b88ca",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:48.931191+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[영상] 고려대 학생총회 정족수 미달 … 오후 10시 30분까지 기다리기로",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52001",
+      "summary": "",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930244+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "c90fb54be7deab90999f",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:48.931164+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 학생총회 1532명 출석… 정족수 충족까지 기다리기로",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52002",
+      "summary": "이지민 서울총학 중앙비상대책위원장은 별도의 재논의 없이 개의 정족수인 2000명을 기다리기로 18일 0시 밝혔다. 이 중비대위장은 “정족수 충족까지 얼마 남지 않은 만큼 의사조정위원회의 논의 없이 계속해서 기다리겠다\"고 말했다.18일 0시 기준 출석 인원은 1532명으로 개의 정족수까지 468명이 남았다. 17일 오후 10시 30분 집계 인원 1011명 보다 521명 늘었다. 앞서 의사조정위원회(의장=이지민)는 17일 오후 8시 30분과 오후 10시 30분 두 차례 회의를 열고 정족수 충족을 기다리기로 결정했다. 당초 학생총회 공고",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930234+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "76a2968c342ebea69e82",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:48.931143+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 학생총회 6시간 34분 만에 개의 … 2151명 모여",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52003",
+      "summary": "대법원장 탄핵소추안 가결에 대한 규탄 결의와 후속 행동을 논의하고자 17일 소집된 학생총회가 18일 오전 1시 4분 고려대 서울캠퍼스 중앙광장에서 개의했다. 당초 소집 공고 시각인 17일 오후 6시 30분으로부터 6시 34분 만에 출석 인원이 2151명에 달해 개의 정족수 2000명을 충족했다. 학생총회에는 안건으로 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’과 ‘결의 안건의 결과에 따른 후속 행동의 전반적 사항을 중앙운영위원회로 위임하는 것에 관한 건’이 상정됐다. 각 안건은 설명과 질의응답, 찬반 토론을 거쳐 표결에",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930215+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "e9b9c22848061bbdd281",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:48.931112+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "6시간 끝에 열린 학생총회 … “사법부 독립 외면한 탄핵소추 규탄한다”",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52005",
+      "summary": "추위에도 2151명 중앙광장서 모여규탄 결의·후속 행동 위임 가결학생총회 불참 촉구 시위도“탄핵 찬반 넘어 열린 공론장” 고려대 학생총회(의장=이지민)가 소집 공고 시각으로부터 6시간 34분 만인 18일 오전 1시 4분 서울캠퍼스 중앙광장에서 열렸다. 조희대 대법원장 탄핵소추안 통과에 대한 규탄 결의와 후속 행동의 중앙운영위원회 위임 안건이 모두 가결됐다. 이지민 서울총학 중앙비상대책위원장의 임기가 18일 종료됨에 따라 김태준 전 정경대 학생회장이 19일부터 중비대위장을 맡아 후속 대응을 이어갈 예정이다. 두 차례 대기 연장 ⋯ 오",
+      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
+      "source": "고대신문",
+      "published_at": "2026-12-18T17:14:48.930176+00:00",
+      "matched_query": "",
+      "feed": "고대신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "a35b6538e0e631c12e22",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:48.931076+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[과기대 선본 'D:ream'] 소통창구 상시 운영으로 실질적인 변화 만들겠다",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33737",
+      "summary": "25일(수)부터 27(금)일 치러지는 제2대 과학기술대학(아래 과기대) 선거에 선거운동본부(아래 선본) 이 단독으로 출마했다. 우리신문사는 지난 18일 의 정후보 김지영(환에공·25, 아래 김)씨, 부후보 원가은(패키징·25, 아래 원)씨를 만났다. 학생들의 바람을 모아 함께 만드는 변화과기대 선본 인터뷰 Q. 출마 계기가 궁금하다.김: 지난 1년간 학부·단과대 학생회 활동을 통해 학생자치가 대학 생활에 실질적인 변화를 만들 수 있다는 것을 경험했다. 동시에 학과·학부별 정보·참여 기회의",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.477163+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "b56093570b9a09c566a2",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.478161+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[신촌·국제캠 선본 ‘WAVE’] 검증된 역량으로 학생사회의 변화 이끄는 ‘실무형 총학’ 만들겠다",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33740",
+      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 가 출마한다. 우리신문사는 지난 18일 의 정후보 차민형(AS·23, 아래 차)씨, 부후보 김현식(신학·24, 아래 김)씨를 만났다. ‘실무형 총학’ 지향…학우들의 일상 속 불편을 구체적인 의제로 Q. 총학 출마 계기는.차: 지난 4년간 학생사회를 지켜보며 학우들의 일상과 학생자치기구 사이에 거리가 있다고 느꼈다. 특히 등록금 인상이 기정사실화된 상황에서도 학생사회가 적극적으로 대응하지 못하는 모습을 보며 학생",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.477099+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "47fc13655ceb15dab081",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.478091+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[신촌·국제캠 선본 ‘파란’] 직접 듣고 행동하는 ‘신문고 총학’ 만들겠다",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33746",
+      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 이 출마한다. 우리신문사는 지난 18일 정후보 김민수(정외·24, 아래 민수)씨, 부후보 김도현(경영·25, 아래 도현)씨를 만났다. ‘학생이 주체가 되는 학교’단과대 찾아 요구 모은다 Q. 총학 출마 계기는.민수: 학과 학생회 활동 중 학과 차원에서 해결하기 어려운 문제를 마주했고, 이를 해결하고자 학생자치연구모임 ‘연걸음’을 결성했다. 이후 M6724 버스 증차를 이끌어내고 서대문구 안전협의체 구성 요구안을 전달",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.477082+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "c35cbfa54d6a4d1b73e8",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.478062+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[신촌·국제캠 선본 ‘Y-not’] 학생 권익 위해 투쟁도 불사, ‘3.0 버전 총학’ 만들겠다",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33759",
+      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 이 출마한다. 우리신문사는 지난 18일 정후보 배현주(정외·23, 아래 배)씨, 부후보 이승종(사학·23, 아래 이)씨를 만났다. ‘한계 없는 변화’ 약속…등록금 인상 저지 최우선 과제로 Q. 총학 출마 계기는. 배: ‘모래알 연세’라는 평가에서 벗어나 서로를 돌아보는 공동체를 만들고 싶었다. 연세 공동체는 함께일 때 가장 빛나기에 개인을 넘어 ‘우리’를 위한 총학이 필요하다고 생각했다. Q. 선본명에는",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.477065+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "0e9c19fcb0e52c3f89dc",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.478032+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "제58대 신촌·국제캠 총학생회 선거, 2년간의 총학 공백 끝낼까",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33757",
+      "summary": "오는 12월 1~3일 신촌·국제캠 제58대 총학생회(아래 총학) 선거가 진행된다. 이번 선거에는 사과대, 국제대 등 5개 단과대에서 세 개의 선본이 출마했다. 네 차례 제58대 총학 선거 불발… 2년간 이어진 비상대책위원회 체제 중앙선거관리위원회(아래 중선관위)에 따르면 지난 18일 입후보 등록이 마감됐다. ▲선거운동본부(아래 선본) (정후보 김민수(정외·24)·부후보 김도현(경영·25)씨) ▲선본 (정후보 배현주(정외·23)·부후보 이승종(사학·23)씨) ▲선본 (정후보 차민형(AS·23)· 부후보",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.477047+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "ed830216a8806adfcb25",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.478003+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "제58대 신촌캠 정책토론회, 세 선본 ‘정책 청사진’ 톺아보니",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33791",
+      "summary": "제58대 총학생회(아래 총학) 선거를 위한 우리대학교의 첫 정책토론회에서는 등록금심의위원회(아래 등심위) 구조를 개편하기 위한 해법을 두고 선거운동본부(아래 선본) 간의 공방이 벌여졌다. 선본 (정후보 배현주(정외·23)씨, 부후보 이승종(사학·23)씨)은 등심위 내 학생위원 비율 확대를 통한 현행 심의 구조의 개선을 강조했다. 반면, 선본 (정후보 차민형(AS·23)씨, 부후보 김현식(신학·24)씨)는 심의 자료 배포 기한 확대 및 등록금 대응 실무협의체 구성을 공약으로 제시했다. 양 선본은 상대 선본이 제",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476724+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "ced42368b2b7f01eeb50",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477696+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "제58대 국제캠 정책토론회, 이동권 확대·집회 가이드라인에 대한 우려 제기돼",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33787",
+      "summary": "제58대 총학생회(아래 총학) 선거를 위한 국제캠 정책토론회에서는 학생들의 권리 보장과 학내외 구성원 간 이해관계를 둘러싼 질의가 이어졌다. 선거운동본부(아래 선본) (정후보 차민형(AS·23)씨, 부후보 김현식(신학·24)씨)에 대해서는 ‘캠퍼스 내 집회 가이드라인 마련’ 공약이 헌법에서 보장하는 집회의 자유를 침해할 수 있다는 우려가 제기됐다. 선본 (정후보 배현주(정외·23)씨, 부후보 이승종(사학·23)씨)에 대해서는 국제캠 인근 광역버스 추가 정차가 기존 인천 시민들의 교통 부담을 가중시킬 수 있다는",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476708+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "7b4b0b151ba0b594d4f4",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477668+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "등록금 인상 대응부터 이수학점 포기제까지… 세 선본 공약 살펴보니",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33795",
+      "summary": "오는 12월 1일(화)부터 시작되는 제58대 총학생회(아래 총학) 선거에 출마한 세 선거운동본부(아래 선본)( · · )는 공통적으로 등록금 인상에 대한 총학 차원의 적극적인 대응과 ‘이수학점 포기제’를 추진한다고 밝혔다. 세 개의 선본은 이러한 공통 공약과 함께 선본별 정책자료집을 지난 22일 배포했다. 우리신문사는 학생들이 세 선본의 공약을 쉽게 이해하고 비교할 수 있도록 각 정책자료집을 토대로 학생들의 관심이 높은 학사제도 개선과 신촌·국제캠 생활 관련 주요 공약을 분석했다. 주요 공약인 등록금 인상",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476692+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "da6c3847b792f2f8af56",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477638+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은?",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33809",
+      "summary": "지난 2년여 동안 우리대학교 총학생회의 빈자리는 비상대책위원회 체제로 채워져 왔습니다. 이번 선거에는 총 세 선거운동본부가 출마했습니다. 2024년 이후 2년 만에 총학생회가 새롭게 출범할 수 있을지 학내 구성원들의 이목이 쏠리고 있습니다. 우리신문사는 지난 17일 백양로로 나가 학우들이 새 총학생회에 바라는 점을 들어봤습니다. 이에 대해 각 선거운동본부는 어떻게 학우들에게 확신을 주고자 하는지 직접 물었습니다. 취재·영상·나레이션 하승민 기자new_min@yonsei.ac.kr취재·영상 김찬서 기자new_gaze@yonsei.ac",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476608+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "b3467f09e6e6b140cbf5",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477545+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] [신촌·국제캠] 'Y-not’ 경고 3회 누적으로 선본 자격 박탈",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33816",
+      "summary": "제58대 총학생회(아래 총학) 선거를 5시간여 앞두고 선거운동본부(아래 선본) 이 경고 3회 누적으로 후보 자격을 상실했다. 30일(월) 22시 50분 개회한 '중앙운영위원회(아래 중운위) 제18차 임시회의’(아래 18차 임시회)에서 ‘제58대 총학 선본 자격 박탈 논의의 안’이 가결되면서다. 은 2027학년도 총학 선거 기간 중 ▲경고 3회 ▲주의 1회 ▲구두주의 1회를 받은 바 있다. 주의는 ▲시행세칙 협의사항 미준수로 2회 ▲세칙사항 미준수로 1회 ▲허위사실 기재로 2회(구두주의 6회 누",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476591+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "95528c2a5cb4a9cfcd6c",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477514+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "‘Y-not’ 선본 자격 박탈··· 중운위 심의 과정 살펴보니",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33819",
+      "summary": "제58대 총학생회(아래 총학) 선거운동본부(아래 선본) (정후보 배현주(정외·23)씨·부후보 이승종(사학·23)씨)이 30일(월) ‘중앙운영위원회(아래 중운위) 제18차 임시회의’에서 선본 자격을 박탈당했다. 「총학 선거 및 학생총투표에 관한 세칙」(아래 선거시행세칙) 제111조 제1호에 따르면 선본이 경고 3회를 받은 경우 중운위는 중앙선거관리위원회(아래 중선관위)의 심의를 거쳐 해당 선본의 자격을 박탈할 수 있다. <Y-n",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476572+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "3e9f5556b27725917870",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477484+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 제58대 총학 선거, 투표율 미달로 선거 무산",
+      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33821",
+      "summary": "제58대 총학생회(아래 총학) 선거가 투표율 미달로 무산됐다. 당초 투표 마감 일시였던 지난 3일 오후 7시 기준 투표율이 32.62%에 그치자, 선거관리위원회는 투표 기간을 7일까지 최대한 연장했다. 그러나 연장 마감일인 7일 24시 기준 최종 투표율은 44.75%로, 개표 성사 기준인 50%를 넘기지 못했다.이번 선거는 세 선거운동본부의 출마로 2024학년도 이후 약 2년 만의 총학 출범에 대한 기대를 모았으나, 결국 총학의 공백을 해소하지 못했다. 이에 오는 2027학년도 1학기 보궐선거 이전까지 총학 비상대책위원회 체제가 지",
+      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
+      "source": "연세춘추",
+      "published_at": "2026-12-18T17:14:46.476530+00:00",
+      "matched_query": "",
+      "feed": "연세춘추",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "연세대학교"
+      ],
+      "id": "15a4f86717aff890b5a1",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:46.477451+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "학생이 묻고 국회의원이 답한 '이공계 교육·연구 정책 간담회'",
+      "url": "http://www.snunews.com/news/articleView.html?idxno=35877",
+      "summary": "지난 25일(수) 자연대(500동) 목암홀에서 ‘황정아 국회의원 초청 이공계 교육·연구 정책 간담회’가 열렸다. 제43대 자연대 학생회 「파람」과 총학생회 대학행정자치연구위원회(대자연)가 공동 주최·주관한 이번 간담회는 이공계 학생과 연구자가 현장에서 겪는 문제를 정책 개선안으로 정리해 국회에 전달하고자 마련됐다. 자연대 배성원 학생회장(물리천문학부·24)은 “과학기술 정책은 연구 환경과 진로에 큰 영향을 미치지만 정책 결정 과정에는 이공계 구성원의 요구가 충분히 반영되지 않고 있다”며 “이번 간담회를 통해 현장의 문제를 구체적인",
+      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
+      "source": "대학신문",
+      "published_at": "2026-12-18T17:14:43.127725+00:00",
+      "matched_query": "",
+      "feed": "대학신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "ccc434ab38fd4e7ea522",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:43.128583+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "다가올 80년을 기약하며, 굿바이 2026 서울대",
+      "url": "http://www.snunews.com/news/articleView.html?idxno=35895",
+      "summary": "올해 개교 80주년을 맞은 서울대에는 많은 일이 있었다. 총학생회(총학) 선거가 세 차례 무산되며 2026 총학 단과대학생회장연석회의(연석회의) 체제가 이어졌고, SNU 커먼즈(SNU Commons) 조성과 관악학생생활관(관악사) 재건축을 둘러싼 변화도 있었다. 여름에 시작된 제29대 총장 선출은 마무리를 앞두고 있다. 대학신문은 2026년 서울대의 한 해를 되돌아봤다. 총학생회 없는 학생사회, 연석회의 1년◇세 차례 무산된 총학 선거=제65대 총학 선거는 지난해 11월 선거와 올해 3월 재선거, 지난달 3차 선거까지 세 차례 모두",
+      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
+      "source": "대학신문",
+      "published_at": "2026-12-18T17:14:43.127663+00:00",
+      "matched_query": "",
+      "feed": "대학신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "a41cb222f5ad9e8afa14",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:43.128508+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "턱없이 부족하지만 좋아해요",
+      "url": "http://www.snunews.com/news/articleView.html?idxno=35853",
+      "summary": "서울대 1년 기획을 위해 올 한 해 발행된 대학신문 기사들을 펼쳐 봤다. 뉴미디어부로 입사해 마지막 기사를 영상이 아닌 2면짜리 기획 기사로 마무리하게 될 줄은 몰랐다. 이번 학기 부편집장으로 일하며 모든 기사를 꼼꼼히 읽었는데도 다시 보니 새삼스러웠다. 익숙한 기사마다 취재 뒷이야기와 당시의 기억이 하나둘 떠올랐다.올해 서울대에는 많은 일이 있었다. 총학생회(총학) 선거가 세 차례 무산돼 2026 총학 단과대학생회장연석회의가 학생사회를 이끌었고, 캠퍼스에서는 행정관과 학생회관을 포함한 크고 작은 공사가 이어졌다. 개교 80주년을",
+      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
+      "source": "대학신문",
+      "published_at": "2026-12-18T17:14:43.127521+00:00",
+      "matched_query": "",
+      "feed": "대학신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "8b159b79249d9e0a56eb",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:43.128353+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[속보] 연운위, 대법원장 탄핵소추 관련 성명 발표… 공동 대응·시국선언은 부결",
+      "url": "http://www.snunews.com/news/articleView.html?idxno=35913",
+      "summary": "오늘 오전 8시 37분, 2027 총학생회 단과대학생회장연석회의(연석회의) 제7차 운영위원회(연운위)에서 조희대 대법원장 탄핵소추에 대한 성명문이 재석 14단위의 만장일치로 채택됐다. 지난 10일(목) 국회 본회의에서 대법원장 탄핵소추안이 통과되자, 연운위는 지난 12일부터 세 차례에 걸쳐 임시회의를 열고 성명문 발표 여부와 그 내용을 논의했다.연운위원들은 학생사회 차원의 입장 표명 필요성에 공감하면서도 성명문의 구체적인 방향성을 두고 이견을 보였다. 사법권의 독립이 위축될 가능성에 우려를 표해야 한다는 의견과 탄핵소추의 정당성에",
+      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
+      "source": "대학신문",
+      "published_at": "2026-12-18T17:14:43.127056+00:00",
+      "matched_query": "",
+      "feed": "대학신문",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "0032a9581913da172ec8",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-18T17:14:43.127922+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "ECC 1번 게이트 24시간 자동 잠금으로 외부인 출입 막는다",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75976",
+      "summary": "ECC 1번 게이트가 12월1일부터 24시간 자동 잠금 조치된다. 기존에는 폐쇄 시간인 오후10시 이전까지 학생증 태깅 없이 자유롭게 드나들 수 있었지만 앞으로는 학생증 태깅이 요구된다. 교내 외부인 출입 관리를 강화하기 위한 조치다.해당 조치는 ECC 보안 수준을 높이기 위해 결정됐다. 제58대 총학생회 스퍼트(스퍼트)가 하반기 정기협의체에서 요구한 사항에 따른 결정이다. 스퍼트는 내일라운지와 맞닿은 1번 게이트에 2번 게이트와 같이 학생증 태깅 후 출입하도록 하는 스피드게이트 설치를 요구한 바 있다. 총무처 총무팀은 1번 게이트",
+      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
+      "source": "이대학보",
+      "published_at": "2026-12-18T17:14:40.637751+00:00",
+      "matched_query": "",
+      "feed": "이대학보",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "이화여자대학교"
+      ],
+      "id": "812d7638702c784e9cda",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:40.638658+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[FROM 편집국] 처음과 같은 마음으로",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75986",
+      "summary": "안녕하세요, 독자 여러분. 이대학보 편집국장 박희원입니다. 시작과 끝이 맞닿는 연말을 향해 가고 있습니다. 편집국장의 이름으로 독자 여러분께 건네는 마지막 글을 씁니다. 이대학보에게 연말은 선거의 다른 말과도 같습니다. 선거 때면 대학이 사회의 축소판이라는 것을 크게 실감합니다. 총학생회를 비롯한 각 단위 학생회 투표율은 매해 개표 요건을 겨우 넘깁니다. 정치에 무관심해진 우리 사회와 꼭 닮은 모습입니다. 물론 저조한 관심은 시민 개인, 학생 개인의 탓만이 아닙니다. 이들을 무관심하게 만든 건 아무리 목소리를 내도 변하지 않는 사회",
+      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
+      "source": "이대학보",
+      "published_at": "2026-12-18T17:14:40.637498+00:00",
+      "matched_query": "",
+      "feed": "이대학보",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "이화여자대학교"
+      ],
+      "id": "94c7a9c9c6659d29ba54",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:40.638425+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "내년 3월 기숙사비심의위원회 신설···학생위원 비율 증가",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76007",
+      "summary": "우리대학이 기숙사비 전담 심의 기구 기숙사비심의위원회를 신설한다. 사생회장과 부회장이 학생위원으로 참여해 사생들의 의견을 전달할 예정이다.기숙사비심의위원회(위원회)는 고등교육법 개정에 따라 2027년 3월1일 구성된다. 고등교육법 제11조의2는 대학이 기숙사비 책정과 납부, 관련 불만 처리 등을 심의하는 위원회를 설치·운영하고 전체 위원의 3할 이상을 학생위원으로 구성하도록 규정하고 있다. 개정안은 3월10일 제정 후 9월11일부터 시행됐다. 위원회는 매년 11월과 12월 사이에 한 차례 기숙사비를 심의할 계획이다. 등록금심의위원회",
+      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
+      "source": "이대학보",
+      "published_at": "2026-12-18T17:14:40.637332+00:00",
+      "matched_query": "",
+      "feed": "이대학보",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "이화여자대학교"
+      ],
+      "id": "da993742063bb5121b26",
+      "category": "등록금·교육",
+      "collected_at": "2026-12-18T17:14:40.638283+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "[이면에서] 이화의 오늘을 담고 내일을 그리다",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76014",
+      "summary": "1741호와 1742호는 모두 ‘이화여대 총학생회 선거’ 보도를 중요 이슈로 다뤘고, 비교적 객관적으로 보도했다.특히 1741호 1면 ‘제59대 총학생회 선거 D-1···이화인들이 차기 총학생회에 전하는 바람은’과 2면으로 이어진 ‘이화인은 소통하는 총학생회를 바란다’ 기사는 이화여대 유권자들의 의견을 잘 반영했다. 또 2면 ‘‘멈추지 않는 변화’ 내건 선본 이펙트’와 3면 ‘“실제 변화 이끌 수 있도록 책임지겠다”’라는 제목과 정수연 정후보와 황지수 부후보 사진을 좌우 대칭으로 편집한 것은 매우 인상적이었다. 다만 1면 ‘3년째",
+      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
+      "source": "이대학보",
+      "published_at": "2026-12-18T17:14:40.637251+00:00",
+      "matched_query": "",
+      "feed": "이대학보",
+      "thumbnail_type": "university_logo",
+      "publisher_group": "university_press",
+      "universities": [
+        "이화여자대학교"
+      ],
+      "id": "0a7ab538e8a829660891",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:40.638197+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "8시30분→10시30분→자정→될 때까지···우여곡절끝 열린 고려대 학생총회",
+      "url": "https://www.khan.co.kr/article/202612181617001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "고려대에서 학생총회가 소집된 17일 학생들이 입장하고 있다. 최서은 기자고려대 학생총회에서 조희대 대법원장 탄핵소추안 통과를 규탄하는 결의안이 18일 가결됐다. 대학가에서 정치 현안을 둘러싼 학생총회가 열린 건 2024년 12·3 내란 사태 이후 약 2년 만이다.고려대 총학생회 중앙비상대책위원회(비대위)는 이날 새벽 서울 성북구 고려대 중앙광장에서 학생총회···",
+      "image_url": "",
+      "source": "경향신문",
+      "published_at": "2026-12-18T17:14:27.517249+00:00",
+      "matched_query": "",
+      "feed": "경향신문",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "f689934fa49b4f94f0e9",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:27.518138+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+      "url": "https://www.khan.co.kr/article/202612181659001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "‘조희대 대법원장 탄핵소추안 가결 관련 이화인 공론장’이 개최된 18일 서울 서대문구 이화여대 교정. 하주언 기자지난 11일 국회의 조희대 대법원장 탄핵소추안 가결 직후부터 이어진 대학가의 움직임은 지난 1주일간 학내 조직·개인 차원의 대자보 등 성명 게재, 현장 시국선언·집회, 학생총회 등 공론장으로 확장하는 양상이다. ‘대학시국선언지도’에 따르면 18일···",
+      "image_url": "",
+      "source": "경향신문",
+      "published_at": "2026-12-18T17:14:27.517094+00:00",
+      "matched_query": "",
+      "feed": "경향신문",
+      "publisher_group": "official_media",
+      "universities": [
+        "이화여자대학교",
+        "고려대학교"
+      ],
+      "id": "163c6d926d42f343bd97",
+      "category": "인권·갈등",
+      "collected_at": "2026-12-18T17:14:27.517956+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
+      "url": "https://www.khan.co.kr/article/202612182117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "18일 새벽 서울 성북구 고려대학교에서 열린 조희대 대법원장 국회 탄핵소추 규탄 결의안 논의 관련 학생총회에서 학생들이 각 단과대 깃발을 흔들고 있다. 연합뉴스고려대가 조희대 대법원장 탄핵소추를 규탄하는 입장을 공식 의결한 데 이어 서울대에서도 학생총회 소집을 위한 움직임이 본격화하고 있다. 연세대와 한양대 등에서도 학생총회 소집을 위한 서명 운동이 진행되···",
+      "image_url": "",
+      "source": "경향신문",
+      "published_at": "2026-12-18T17:14:27.516785+00:00",
+      "matched_query": "",
+      "feed": "경향신문",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교",
+        "연세대학교",
+        "고려대학교"
+      ],
+      "id": "259bdc36667bd9e94d84",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:27.517639+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "연세대, 오는 22일 자정에 '대법원장 탄핵규탄' 학생총회 소집",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900312&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 연세대학교 신촌캠퍼스 연희관고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄안이 의결된 데 이어 연세대에서도 학생총회가 열립니다.…",
+      "image_url": "https://img.sbs.co.kr/newimg/news/20261022/202233928.jpg",
+      "source": "SBS 뉴스",
+      "published_at": "2026-12-18T17:11:18+00:00",
+      "matched_query": "",
+      "feed": "SBS 뉴스",
+      "publisher_group": "official_media",
+      "universities": [
+        "연세대학교",
+        "고려대학교"
+      ],
+      "id": "3d0bc021041a1e63bf97",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:22.554629+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "새벽 광장 지킨 고대생 2000여명 “曺탄핵 규탄”",
+      "url": "https://www.donga.com/news/Society/article/all/20261219/135229048/2",
+      "summary": "고려대 학생들이 17일 오후 6시 30분부터 18일 오전 3시 37분까지 약 9시간에 걸쳐 학생총회를 열고 2201명 중 2166명(98.4%)의 찬성으로 조희대 대법원장 탄핵소추 규탄을 공식 결의했다. 고려대가 정치 현안을 다루는 총회를 연 것은 2024년 12월 이후 처음이다. 당시 2152명이 서울 성북구 고려대 중앙광장에 모여 윤석열 전 대통령의 12·3 비상계엄을 반대했던 고려대 학생들이 2년 뒤 같은 장소에서 더불어민주당 등 범여권 주도로 국회를 통과한 대법원장 탄핵소추를 규탄한 것. 고려대 총학생회 중앙비상대책위원회는 전날 오후 6시 반 총회 소집을 시작했다. 학생총회는 재학생과 휴학생까지 모두 참여해 안건에 대해 1인 1표로 의결하는 기구다. 고려대 총학생회칙에 따르면 최고의결기구인 총회는 2000명 이상의 출석으로 개의하고, 출석 과반수의 찬성으로 의결한다.초반 총회는 정족수 미달로 개의하지 못했다. 그러나 학생들은 추운 겨울밤 날씨에도 중앙광장을 지키며 자유발언",
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228520.1.jpg",
+      "source": "동아일보",
+      "published_at": "2026-12-18T16:40:00+00:00",
+      "matched_query": "",
+      "feed": "동아일보",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "80bba38b975c878f4ff6",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:35.370591+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "“나는 좌파지만 曺탄핵 반대” 겨울밤 추위속 9시간 밤샘 총회",
+      "url": "https://www.donga.com/news/Society/article/all/20261218/135229060/2",
+      "summary": "“현재 행태는 대법원을 길들여서 장악하려는 것으로밖에 안 보입니다.” 18일 오전 1시 26분경 서울 성북구 고려대 중앙광장. 2000여 명 앞에서 마이크를 잡은 고려대 경제학과 25학번 김민서 씨는 “살면서 저보다 좌파적인 사람 많이 못 봤다”며 더불어민주당 등 범여권의 조희대 대법원장 탄핵 추진을 정면으로 비판했다. 17일 오후 6시 30분부터 고려대에서는 조 대법원장 탄핵소추안 가결 이후 첫 학생총회가 열렸다. 이날 모인 학생 중 102명은 마이크를 들고 자신의 주장을 밝혔고, 9시간에 걸쳐 진행된 총회의 전 과정은 고려대 교육TV방송국(KUTV) 유튜브를 통해 생중계됐다.● 고려대 ‘탄핵 규탄’ 98% 가결전날 오후 6시 반 총회가 소집됐지만 2시간 동안 모인 인원은 773명에 불과했다. 개의 정족수인 2000명의 절반에도 못 미치는 규모다. 그러나 학생들은 중앙광장을 떠나지 않고 오후 9시경부터 자유 발언을 시작했다. 이 모습이 학내 커뮤니티와 소셜네트워크서비스(SNS",
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228913.4.jpg",
+      "source": "동아일보",
+      "published_at": "2026-12-18T16:40:00+00:00",
+      "matched_query": "",
+      "feed": "동아일보",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "0c69f1d795d655d37dad",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:35.370764+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "與시의원, 고려대 총회에 “고무신-막걸리 선거” 논란",
+      "url": "https://www.donga.com/news/Politics/article/all/20261218/135229058/2",
+      "summary": "더불어민주당 경주시의원이 조희대 대법원장 탄핵소추 규탄 결의안을 논의하기 위해 소집됐던 고려대 학생총회를 ‘고무신 선거’와 ‘막걸리’에 빗대 논란이 되자 게시글을 돌연 삭제했다. 김경주 경주시의원은 17일 X(옛 트위터)에 “정족수 2000명을 모으고자 식사 1300인분을 준비한 것은 ‘고무신 선거’와 ‘막걸리 선거’를 보는 것 같다”고 올렸다가 현재는 삭제한 상태다. 김 시의원은 학생총회 불참을 독려하는 학생들의 사진과 함께 “용감한 대학생분들은 불합리한 총회를 거부하고 계신다. 응원한다”고 적기도 했다. 앞서 고려대 총학생회 중앙비상대책위원회는 졸업생들로부터 모금한 후원금 등으로 이날 오후 6시 30분부터 18일 오전 3시 30분경까지 이뤄진 야외 학생총회 현장에 간식과 핫팩 등을 제공한 것으로 알려졌다. 학생총회에선 참석자 2201명 가운데 2166명의 찬성(98.4%)으로 조 대법원장 탄핵소추안 가결을 규탄하는 결의안을 가결했다. 이에 대해 친청(친정청래)계 스피커인 유",
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228770.1.jpg",
+      "source": "동아일보",
+      "published_at": "2026-12-18T16:40:00+00:00",
+      "matched_query": "",
+      "feed": "동아일보",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "4507a6b3d3eb43be7961",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:35.370858+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "‘反탄핵’ 공동행동 대학가 확산… 고대 이어 서울대·연대·서강대 총학도 서명 중",
+      "url": "https://www.google.com/search?q=%22%E2%80%98%E5%8F%8D%ED%83%84%ED%95%B5%E2%80%99+%EA%B3%B5%EB%8F%99%ED%96%89%EB%8F%99+%EB%8C%80%ED%95%99%EA%B0%80+%ED%99%95%EC%82%B0%E2%80%A6+%EA%B3%A0%EB%8C%80+%EC%9D%B4%EC%96%B4+%EC%84%9C%EC%9A%B8%EB%8C%80%C2%B7%EC%97%B0%EB%8C%80%C2%B7%EC%84%9C%EA%B0%95%EB%8C%80+%EC%B4%9D%ED%95%99%EB%8F%84+%EC%84%9C%EB%AA%85+%EC%A4%91%22+%EC%9D%B8%ED%84%B0%EB%84%B7%ED%83%80%EC%9E%84%EC%A6%88",
+      "summary": "‘反탄핵’ 공동행동 대학가 확산… 고대 이어 서울대·연대·서강대 총학도 서명 중 인터넷타임즈",
+      "image_url": "",
+      "source": "인터넷타임즈",
+      "published_at": "2026-12-18T14:52:45+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "b29fd0c946c0367b98d1",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.169056+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "서울대 이어 연세대도 학생총회 소집 충족…대학가 움직임 확산(종합2보)",
+      "url": "https://www.google.com/search?q=%22%EC%84%9C%EC%9A%B8%EB%8C%80+%EC%9D%B4%EC%96%B4+%EC%97%B0%EC%84%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EC%86%8C%EC%A7%91+%EC%B6%A9%EC%A1%B1%E2%80%A6%EB%8C%80%ED%95%99%EA%B0%80+%EC%9B%80%EC%A7%81%EC%9E%84+%ED%99%95%EC%82%B0%28%EC%A2%85%ED%95%A92%EB%B3%B4%29%22+%EB%89%B4%EC%8A%A41",
+      "summary": "서울대 이어 연세대도 학생총회 소집 충족…대학가 움직임 확산(종합2보) 뉴스1",
+      "image_url": "",
+      "source": "뉴스1",
+      "published_at": "2026-12-18T14:26:01+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교",
+        "연세대학교"
+      ],
+      "id": "f24f47c24a7088d1c9f6",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866747+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "경희대·시립대·외대 총학, 탄핵소추 공등 대응 추진",
+      "url": "https://www.newsis.com/view/NISX20261218_0003915714",
+      "summary": "경희대·시립대·외대 총학, 탄핵소추 공등 대응 추진 뉴시스",
+      "image_url": "",
+      "source": "뉴시스",
+      "published_at": "2026-12-18T14:04:52+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "bd3a6ef8efd78e7a292a",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:05.862163+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "서울대도 학생총회 소집 추진… 대학가에 퍼지는 ‘대법원장 탄핵 규탄’",
+      "url": "https://www.google.com/search?q=%22%EC%84%9C%EC%9A%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EC%86%8C%EC%A7%91+%EC%B6%94%EC%A7%84%E2%80%A6+%EB%8C%80%ED%95%99%EA%B0%80%EC%97%90+%ED%8D%BC%EC%A7%80%EB%8A%94+%E2%80%98%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5+%ED%83%84%ED%95%B5+%EA%B7%9C%ED%83%84%E2%80%99%22+Chosunbiz",
+      "summary": "서울대도 학생총회 소집 추진… 대학가에 퍼지는 ‘대법원장 탄핵 규탄’ Chosunbiz",
+      "image_url": "",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-18T13:11:00+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "91e0df4b0331d8fa309b",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866422+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "경희대·시립대·외대 총학 '조희대 탄핵소추' 공동 대응 추진",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04398486645679832&mediaCodeNo=257",
+      "summary": "경희대·시립대·외대 총학 '조희대 탄핵소추' 공동 대응 추진 이데일리",
+      "image_url": "",
+      "source": "이데일리",
+      "published_at": "2026-12-18T12:40:03+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "69a72bf76475cb4d9022",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:05.513494+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "경희대·시립대·한국외대 총학생회, 조희대 탄핵소추 공동대응 추진",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742934",
+      "summary": "경희대·시립대·한국외대 총학생회, 조희대 탄핵소추 공동대응 추진 KBS 뉴스",
+      "image_url": "",
+      "source": "KBS 뉴스",
+      "published_at": "2026-12-18T12:26:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "e5c25c45810a2a9ad054",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:04.544813+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "경희대·시립대·외대 총학생회, 대법원장 탄핵소추 공동 대응 추진",
+      "url": "https://news.jtbc.co.kr/article/NB12333782",
+      "summary": "경희대·시립대·외대 총학생회, 대법원장 탄핵소추 공동 대응 추진 JTBC",
+      "image_url": "",
+      "source": "JTBC",
+      "published_at": "2026-12-18T12:22:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "058262ed9a987d384cfd",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:04.213456+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "대학생들 조희대 탄핵 반대 행동 확산…고려대·서울대 학생총회·전국 대학 연대",
+      "url": "https://www.google.com/search?q=%22%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4+%EC%A1%B0%ED%9D%AC%EB%8C%80+%ED%83%84%ED%95%B5+%EB%B0%98%EB%8C%80+%ED%96%89%EB%8F%99+%ED%99%95%EC%82%B0%E2%80%A6%EA%B3%A0%EB%A0%A4%EB%8C%80%C2%B7%EC%84%9C%EC%9A%B8%EB%8C%80+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%C2%B7%EC%A0%84%EA%B5%AD+%EB%8C%80%ED%95%99+%EC%97%B0%EB%8C%80%22+%EC%A0%9C%EB%AF%BC%EC%9D%BC%EB%B3%B4",
+      "summary": "대학생들 조희대 탄핵 반대 행동 확산…고려대·서울대 학생총회·전국 대학 연대 제민일보",
+      "image_url": "",
+      "source": "제민일보",
+      "published_at": "2026-12-18T12:19:30+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교",
+        "고려대학교"
+      ],
+      "id": "8ca659c0e1a33657d04b",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866651+00:00",
+      "link_type": "search_fallback"
+    },
     {
       "title": "[단독]고대 비대위원장, 총회후 첫 인터뷰…“청년들, 언제든지 일어날 수 있는 존재”",
       "url": "https://www.mk.co.kr/news/society/12237674",
@@ -43,1106 +1435,404 @@
       "link_type": "publisher_direct"
     },
     {
-      "title": "제 49대 총학생회장단 선거...오는 11월 17일부터 이틀간 본투표 진행",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2454",
-      "summary": "‘이룸’ 선거운동본부 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)가 2027학년도 한국체육대학교 제49대 총학생회장단 선거에 단독 입후보했다. 올해 비상대책위원회(이하 비대위)가 학생 자치를 맡아 온 가운데, 두 후보에게 출마를 결심한 이유와 다시 세우고 싶은 총학생회의 모습을 물었다.서로 다른 경험, 총학생회 재출범을 향한 결심2022년 총학생회 대외협력국원과 2024년 학생복지국원으로 활동한 김상민 정후보는 “그 경험을 바탕으로 기존 총학생회가 쌓아 온 좋은 전통은 이어 가고, 부족했던 부분은 개선해 나가고 싶다",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806536+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "bf02d0c3a1155c827dd3",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:10.807956+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[KNSB NEWS] 2026학년도 10월 월간 뉴스",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2456",
-      "summary": "[제49대 총학생회장단 선거]“한국체육대학교 총학생회 선거시행세칙에 따라 온라인 투표 방식 의결 ···”[한국체대X용인대: 2026 한용전]“최종 스코어 3:2 용인대 우승···”[제107회 전국체육대회]“나고야·아이치 AG 은 김민성, 장동환 이번 대회 금···”아나운서_ 김태희기자_ 최정인 최세영 김민서영상_ 이우진",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806476+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "6e2829d198f684c969f7",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:10.807889+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "2027학년도 총학생회장단 후보자 공청회 기조연설 전문",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2469",
-      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)가 주최한 2027학년도 총학생회장단 후보자 공청회(이하 공청회)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 열렸다.선거운동본부 ‘이룸’의 김상민 총학생회장 후보(스포츠산업 22)와 김민석 부총학생회장 후보(체육 24)는 기조연설에서 문화·복지·시설·소통·교육 5개 분야 20개 공약을 발표했다. 공청회에는 중선관위 위원과 학우들이 참석했다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 본지는 이날 기조연설 전문을",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806272+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "3d70e19b3761651cb50b",
-      "category": "복지·문화",
-      "collected_at": "2026-12-18T03:34:10.807715+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "2027학년도 총학생회장단 후보자 공청회 사전 질의응답",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2470",
-      "summary": "제6대 중앙선거관리위원회(위원장 이하윤, 이하 중선관위)가 주최한 2027학년도 총학생회장단 후보자 공청회(이하 공청회)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 열렸다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 공청회에는 총학생회장단 후보 ‘이룸’의 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)를 포함해 중선관위와 학우들이 참석했다.이 기사는 공청회 사전 질의응답 내용을 싣는다. 중선관위는 10월 27일~11월 4일 우리 대학 재학생에게서 구글",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806244+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "ef03722bb861eed8e7ca",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:10.807670+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "2027학년도 총학생회장단 후보 ‘이룸’, 공청회 현장 질문에 답하다",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2471",
-      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)가 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 2027학년도 총학생회장단 후보자 공청회(이하 공청회)를 열었다.공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 진행됐다. 공청회에는 총학생회장단 후보 ‘이룸’의 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24), 중선관위 위원, 학우들이 참석했다.현장 질의응답에서 나온 학우들의 질문과 후보자들의 답변을 정리했다.▷독자 편의를 위해 발언 일부를 삭제·편집했습니다. 공청회",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806215+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "257afa44695bda854ad4",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:10.807626+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "공약 실현 가능성부터 형평성까지... ‘이룸’ 공청회서 검증 이어져",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2472",
-      "summary": "제6대 중앙선거관리위원회(이하 중선관위·위원장 이하윤)는 지난 11일 오후 6시 35분 본관 1층 합동강의실에서 2027학년도 제 49대 총학생회장단 후보자 공청회를 열었다. 학우들은 ‘이룸’ 선거운동본부 공약의 실현 가능성과 민간기업 협력의 형평성을 물었다. 공청회는 ▲후보자 기조연설 ▲사전 질의응답 ▲현장 질의응답 ▲마무리 발언 ▲이벤트 순으로 이어졌다.기조연설에서 ‘이룸’ 선거운동본부 김상민 정후보(스포츠산업 22)와 김민석 부후보(체육 24)는 ‘함께하는 오늘에서 이루는 내일로’라는 슬로건 아래 ▲문화 ▲복지 ▲시설 ▲소통",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806187+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "d770d34c9e518a49fcb1",
-      "category": "복지·문화",
-      "collected_at": "2026-12-18T03:34:10.807581+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "‘이룸’ 당선인 “작은 약속도 가볍게 여기지 않겠다”",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2479",
-      "summary": "제49대 총학생회장단 ‘이룸’의 김상민 총학생회장 당선인(스포츠산업 22)과 김민석 부총학생회장 당선인(체육 24)이 “작은 약속도 가볍게 여기지 않겠다”며 공약 실천을 다짐했다. 두 당선인은 11월 17일~18일 치러진 선거에 단독 출마해 찬성률 93.19%로 당선됐다.김상민 당선인은 “당선은 끝이 아니라 이제부터 시작될 약속의 첫 단계라고 생각합니다. 학우 여러분의 목소리에 귀 기울이고 작은 약속도 가볍게 여기지 않겠습니다”라고 말했다. 이어 선거에 참여한 학우들과 선거운동본부원들에게 감사의 뜻을 전했다. 김상민 당선인은 이번",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.806038+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "5f2270201fcfc842f993",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:10.807454+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "총학생회, 2027년 ‘천원의 아침밥’ 사업 신청",
-      "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2493",
-      "summary": "제49대 총학생회 ‘이룸’과 대학본부가 12월 10일 농림축산식품부의 2027년도 ‘천원의 아침밥’ 사업에 참여 신청서를 냈다. 이른 아침 수업을 듣는 학우와 행복관에 사는 학우의 아침 식사를 돕기 위해서다. 선정 결과는 12월 중 나올 예정이어서 시행 여부는 아직 정해지지 않았다.총학생회에 따르면 이날 열린 협의에는 문원재 총장과 훈련처장, 입시학생팀장, 담당 교직원, 총학생회장단이 참석했다. 총학생회장단이 사업의 필요성과 운영 방안을 설명했고, 총장이 동의해 같은 날 신청서를 제출했다.총학생회가 제안한 운영안은 외부 식품업체에서",
-      "image_url": "https://cdn.news.knsu.ac.kr/image/logo/toplogo_20250328052326.png",
-      "source": "KNSU 미디어",
-      "published_at": "2026-12-18T03:34:10.805788+00:00",
-      "matched_query": "",
-      "feed": "KNSU 미디어",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "한국체육대학교"
-      ],
-      "id": "28b7657c29635d1fdcb0",
-      "category": "등록금·교육",
-      "collected_at": "2026-12-18T03:34:10.807272+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "우리라는 별들이 만나 빛나는 ‘NOVA’··· 백마대동제 9월말 열린다",
-      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21142",
-      "summary": "우리 학교 백마대동제 ‘ACCESSIO: NOVA’가 오는 9월 29일과 30일 이틀간 학군단 운동장 일대에서 열린다. 올해 대동제는 예년과 다른 여건 속에서 추진되고 있다. 축제준비위원회(이하 축준위)는 디지털융합혁신파크 건설로 남부운동장 사용이 제한되고 총학생회 비상대책위원회(이하 비대위) 체제가 이어지는 상황 속에서 대동제를 준비하고 있다. 충대신문이 축준위 관계자를 만나 올해 대동제의 준비 과정과 그 과정에서 달라진 점, 그리고 축제의 방향에 대해 들어봤다. 올해 대동제 준비 과정에서 가장 크게 체감될 변화는 행사 장소다.",
-      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
-      "source": "충대신문",
-      "published_at": "2026-12-18T03:34:05.184191+00:00",
-      "matched_query": "",
-      "feed": "충대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "충남대학교"
-      ],
-      "id": "2144e56c407d23f76336",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:05.185479+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "1년 만의 전체학생대표자회의, 학생사회 차원 통합 대응 방안 논의",
-      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21166",
-      "summary": "지난 9월 16일 경상대학 김정규홀에서 2026학년도 제1차 전체학생대표자회의(이하 전학대회)가 열렸다. 이번 전학대회에는 중앙운영위원과 상임위원을 비롯한 단과대학 및 학과 학생대표자 등이 참석했다. 전학대회는 사전 등록한 대표자 201명 중 141명이 출석해 개회 정족수를 충족했으며, 우리 학교가 추진 중인 국립공주대와의 통합 경과를 공유하고 공동 대응 방안을 논의했다. 이번 전학대회는 지난해 7월 16일 이후 약 1년 만에 열렸다. 당시 전학대회에서도 국립공주대와의 통합 문제가 논의됐으나 개회 정족수를 충족하지 못했다. 전학대회",
-      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
-      "source": "충대신문",
-      "published_at": "2026-12-18T03:34:05.183498+00:00",
-      "matched_query": "",
-      "feed": "충대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "충남대학교"
-      ],
-      "id": "0e89daa2a91c24bbc584",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:34:05.184920+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "‘무산’의 악순환 끊을까, 변화된 세칙 속 2027 총선거 시작",
-      "url": "http://press.cnu.ac.kr/news/articleView.html?idxno=21201",
-      "summary": "지난 10월 27일 제57대 온리 총대의원회의 중앙선거관리위원회 구성 공고를 시작으로 총학생회 회장단을 비롯한 학생자치기구 총선거가 시작됐다. 특히 이번 선거는 선거시행세칙 개정 등 변경 사항이 적용된 가운데 실시된다. 11월 16일부터 22일까지 선거 운동이 이뤄졌으며, 23일부터 본투표가 진행된다. 제57대 총학생회 선거 무산 이후 처음으로 실시되는 총선거인 만큼, 그 결과에 학내 관심이 쏠리고 있다. 총선거는 선거 공고 이후 후보자 등록, 참모장 연석회의와 정책토론회, 선거 운동을 거쳐 투표로 마무리된다. 총학생회 회장단 선거",
-      "image_url": "https://cdn.press.cnu.ac.kr/image/logo/toplogo_20220217035554.png",
-      "source": "충대신문",
-      "published_at": "2026-12-18T03:34:05.182753+00:00",
-      "matched_query": "",
-      "feed": "충대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "충남대학교"
-      ],
-      "id": "7c8dd41e89d4ae360667",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:05.184339+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "2026년 2학기 전체학생총회 개회... 회칙 개정안 3건 모두 가결",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14816",
-      "summary": "지난달 21일 우리대학 대강당에서 2학기 전체학생총회(이하 학생총회)가 개회됐다. 이번 학생총회에서는 △세칙 및 규칙의 자구 수정 절차 신설 △정·부 감사위원장 피선거권 관련 규정 정비 △인용 조항 오류 수정 총 세 건의 개정안이 모두 가결됐다. 총회는 「민중서울시립대학교 총학생회칙」 제19조에 따라 소집되며 「학생총회 의사진행에 대한 기본세칙」 제8조에 따라 서면동의안과 현장 참여를 합해 전체 재학생 10분의 1 이상인 841명 이상의 참여가 필요하고 그중 재학생 25분의 1 이상인 337명 이상의 현장 참여가 필요하다. 이번 학",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269732+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "title": "경희대·시립대·외대 총학, 조희대 탄핵소추 공동 대응 추진 [초유의 대법원장 탄핵]",
+      "url": "https://www.fnnews.com/news/202612182100564473",
+      "summary": "경희대·시립대·외대 총학, 조희대 탄핵소추 공동 대응 추진 [초유의 대법원장 탄핵] 파이낸셜뉴스",
+      "image_url": "",
+      "source": "파이낸셜뉴스",
+      "published_at": "2026-12-18T12:05:04+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
       "universities": [
         "서울시립대학교"
       ],
-      "id": "969144e9917887112a9e",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:34:02.271225+00:00",
+      "id": "1b1236816f451657cff0",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:06.517121+00:00",
       "link_type": "publisher_direct"
     },
     {
-      "title": "“학생표 5.6% 반영은 부족해”… 제11대 총장 선거 앞두고 반영 비율 조정 논의",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14817",
-      "summary": "제11대 서울시립대학교 총장후보자 선거(이하 총장 선거)를 앞두고 중앙운영위원회가 총장 선거 내 학생 투표 반영 비율을 현행 5.6%에서 10%로 상향해야 한다는 공식 입장을 확정하며 본격적인 행보에 나섰다. 대학의 수장 ‘총장’, 법적 선출 근거와 행정적 의미총장은 단순한 행정 수장을 넘어 △교육 철학 △연구 환경 △캠퍼스 인프라 발전 방향 △학사제도 △학생 복지 등을 총괄하는 책임을 갖는다. 특히 우리대학은 서울특별시가 설립·운영하는 국내 유일의 시립 고등교육기관으로서 총장의 리더십과 행정 역량이 대학의 위상과 직결된다. 총장",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269702+00:00",
+      "title": "동대문구 3개 대학 총학생회, 조희대 탄핵소추 공동대응 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261218173700004",
+      "summary": "(서울=연합뉴스) 김동한 기자 = 서울 동대문구 소재 경희대·서울시립대·한국외대 등 3개 대학 총학생회가 18일 긴급회의를 열고 조희대 대법원장...",
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121801950000401_P2.jpg",
+      "source": "연합뉴스",
+      "published_at": "2026-12-18T11:48:47+00:00",
       "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "feed": "연합뉴스",
+      "publisher_group": "official_media",
       "universities": [
         "서울시립대학교"
       ],
-      "id": "4b490eea310acabb135a",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:02.271176+00:00",
+      "id": "a6eb41da0dea33111757",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:20.067657+00:00",
       "link_type": "publisher_direct"
     },
     {
-      "title": "2027 학생자치기구 정기선거 막 올라... 총학생회는 2파전 경선 구도",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14821",
-      "summary": "2027학년도 학생자치기구 정기선거(이하 정기선거)가 본격화되며 지난 28일부터 각 입후보 선거운동본부(이하 선본)의 선거운동이 시작됐다. 이번 정기선거에는 △총학생회(이하 총학) △경영대 △공과대 △자과대 △자융대 △정경대 △예체대 △인융대 총 9개 선본이 입후보했으며 △감사위 △도과대 △인문대는 후보 불출마로 선거가 무산됐다.총학 2파전 경선, 3년 만에 성사돼이번 제63대 총학 선거는 지난 2024학년도 정기선거 이후 약 3년 만에 경선으로 치러진다(▶참고기사: 제792호 1면 「2024학년도 학생자치기구 결정 “성원에 잊지",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269581+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "title": "서울대도 학생총회 개최 전망…'탄핵 규탄' 학생총회 대학가 확산",
+      "url": "https://www.google.com/search?q=%22%EC%84%9C%EC%9A%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EA%B0%9C%EC%B5%9C+%EC%A0%84%EB%A7%9D%E2%80%A6%27%ED%83%84%ED%95%B5+%EA%B7%9C%ED%83%84%27+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EB%8C%80%ED%95%99%EA%B0%80+%ED%99%95%EC%82%B0%22+%EB%89%B4%EC%8B%9C%EC%8A%A4",
+      "summary": "서울대도 학생총회 개최 전망…'탄핵 규탄' 학생총회 대학가 확산 뉴시스",
+      "image_url": "",
+      "source": "뉴시스",
+      "published_at": "2026-12-18T11:37:42+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
       "universities": [
-        "서울시립대학교"
+        "서울대학교"
       ],
-      "id": "a3a99e1863a66ed86424",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:02.271060+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "개회 인원과 표결 참여 인원 사이 간극... 전체학생총회 의결 절차의 과제",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14833",
-      "summary": "‘정족수 너머의 학생총회’: 개회와 의결의 간극을 묻다[정족수 너머의 학생총회-①]학생사회 최고 의결기구인 전체학생총회가 개회정족수를 채우는 데 그치면서 실질적인 의결과 숙의가 충분히 이뤄지지 못하고 있다. 서울시립대신문은 2026년 2학기 전체학생총회에서 드러난 개회 인원과 현장 표결 수의 간극을 계기로 최근 3년(6개 학기) 대의원회 회의록과 총학생회칙·기본세칙, 타 대학 사례를 짚어봤다. 형식적인 정족수 충족을 넘어 학우들의 뜻이 온전히 반영되는 학생총회 의결 구조를 모색한다.지난 9월 21일 우리대학 대강당에서 열린 2026",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269276+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울시립대학교"
-      ],
-      "id": "d4e8247330650be9293d",
+      "id": "dd04f4fd8db916e6126a",
       "category": "의결·자치",
-      "collected_at": "2026-12-18T03:34:02.270819+00:00",
-      "link_type": "publisher_direct"
+      "collected_at": "2026-12-18T17:14:13.866525+00:00",
+      "link_type": "search_fallback"
     },
     {
-      "title": "17개 안건 중 11건 합의 도출... 2026 교학협의회 마무리",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14834",
-      "summary": "지난 11일 대학본부 7층 대회의실에서 2026 교학협의회가 개최됐다. 제 62대 총학생회(이하 총학)가 발의한 17개 안건은 △수용 7건 △일부수용 4건 △장기검토 4건 △수용불가 2건으로 마무리됐다.'학점취소제' 다음해 1학기 도입... 톡학생증 재도입·시설 개선 확정이번 교학협의회에는 이찬민 총학생회장과 단과대 회장단 등 학생대표 14명과 대학본부 관계자가 참석했다. 원용걸 총장은 \"우리대학 학생 만족도가 타 대학에 비해 월등히 높고 매년 증가하는 추세\"라며 \"만족도가 100%에 미치지 못하는 부분을 논의해 더 높일 방향을 찾",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269247+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울시립대학교"
-      ],
-      "id": "4a582bf3e4f6dad27abd",
-      "category": "복지·문화",
-      "collected_at": "2026-12-18T03:34:02.270771+00:00",
-      "link_type": "publisher_direct"
+      "title": "'조희대 탄핵 반대' 전국대학 총학생회 뭉쳤다 \"향후 공동행동 방향 모색\"",
+      "url": "https://www.google.com/search?q=%22%27%EC%A1%B0%ED%9D%AC%EB%8C%80+%ED%83%84%ED%95%B5+%EB%B0%98%EB%8C%80%27+%EC%A0%84%EA%B5%AD%EB%8C%80%ED%95%99+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C+%EB%AD%89%EC%B3%A4%EB%8B%A4+%22%ED%96%A5%ED%9B%84+%EA%B3%B5%EB%8F%99%ED%96%89%EB%8F%99+%EB%B0%A9%ED%96%A5+%EB%AA%A8%EC%83%89%22%22+%ED%8E%9C%EC%95%A4%EB%A7%88%EC%9D%B4%ED%81%AC",
+      "summary": "'조희대 탄핵 반대' 전국대학 총학생회 뭉쳤다 \"향후 공동행동 방향 모색\" 펜앤마이크",
+      "image_url": "",
+      "source": "펜앤마이크",
+      "published_at": "2026-12-18T11:20:18+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "3e2d561652d3696cf329",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.168199+00:00",
+      "link_type": "search_fallback"
     },
     {
-      "title": "2027학년도 학생자치기구 정기선거 막 내려",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14835",
-      "summary": "2027학년도 학생자치기구 정기선거가 지난 9일부터 12일까지 진행됐다. 2파전 경선으로 치러진 제63대 총학생회(이하 총학)선거에서는 기호 2번 ‘찬란’이 유효투표의 약 66.4%를 얻어 승리를 거뒀으며 단일 후보가 출마한 7개 단과대 역시 개표 정족수와 과반 찬성을 충족해 당선됐다. 반면 △감사위 △도과대 △인문대는 후보 불출마로 선거가 무산됐다.총학 경선 ‘찬란’ 38.6%p 격차 승리, 연장 투표 거친 3개 단과대도 당선이번 제63대 총학 선거 최종 투표율은 24.56%로 유권자 8220명 중 2019명이 투표했다. 기호 2",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269219+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울시립대학교"
-      ],
-      "id": "50986521de36f2df5faa",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:34:02.270723+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "서면동의안 비중 높은 의결 구조, 숙의 살아있는 학생총회 되려면",
-      "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14842",
-      "summary": "‘정족수 너머의 학생총회’: 개회와 의결의 간극을 묻다[정족수 너머의 학생총회-②]학생사회 최고 의결기구인 전체학생총회가 개회정족수를 채우는 데 그치면서 실질적인 의결과 숙의가 충분히 이뤄지지 못하고 있다. 서울시립대신문은 2026년 2학기 전체학생총회에서 드러난 개회 인원과 현장 표결 수의 간극을 계기로 최근 3년(6개 학기) 대의원회 회의록과 총학생회칙·기본세칙, 타 대학 사례를 짚어봤다. 형식적인 정족수 충족을 넘어 학우들의 뜻이 온전히 반영되는 학생총회 의결 구조를 모색한다. 지난 9월 열린 2026년 2학기 전체학생총회(이",
-      "image_url": "https://cdn.press.uos.ac.kr/image/logo/toplogo_20200421033805.png",
-      "source": "서울시립대신문",
-      "published_at": "2026-12-18T03:34:02.269039+00:00",
-      "matched_query": "",
-      "feed": "서울시립대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울시립대학교"
-      ],
-      "id": "93a08b0ec558a237d1fe",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:34:02.270559+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "7년째 빈 원생회, 올해도 선거는 왜 안 열렸나",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39824",
-      "summary": "우리 대학 기숙사 학생 자치기구인 대학생활원 원생회가 7년째 공석인 가운데 올해도 정기선거가 열리지 않았다. 원생회가 없어 선거를 치러야 하는데, 정작 원생회가 없으면 선거를 열 수 없도록 회칙이 짜여 있는 것으로 드러났다. 대학생활원은 취재가 시작되자 이를 바로잡겠다며 내년 3월 보궐선거를 추진하겠다고 밝혔다.26일 대학생활원은 올해 11월에 열었어야 할 원생회 선거를 추진하지 않았다고 밝혔다. 원생회칙 제35조는 원생회장 선거를 임기 전년도 11월 중에 실시하되, 부득이한 경우 시기를 바꿀 수 있도록 정하고 있다.■원생회 없인",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.226720+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "7e59619bee1b27956a15",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:59.227956+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 총학 선거 5년 연속 투표 연장",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39865",
-      "summary": "우리 대학 2027학년도 총학생회 및 단과대학 학생회 선거가 개표 요건인 투표율 50%를 넘기지 못해 투표 기간이 하루 연장됐다. 투표 기간 연장은 5년 연속이다.오늘(26일) 우리 대학 학생회 선거 온라인투표시스템에 따르면, 지난 24일부터 사흘간 진행된 투표에서 총학생회 투표율은 48.65%(오후 7시 기준)에 그쳤다. 단과대학 학생회 선거에서도 △간호대학 △경영대학 △경제통상대학 △공과대학 등에서 과반을 채우지 못했다. 개표 요건을 넘기지 못한 단위는 모두 8개다.우리 대학 중앙선거관리위원회(중선관위)는 오늘 오후 7시 총학생",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.226621+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "e5ec428a1724871441f8",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:59.227854+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 2027 총학생회, 전진 이끈다",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39873",
-      "summary": "제59대 총학생회장단 선거에서 단독 출마한 기호 1번 ‘전진’ 선거운동본부(선본)가 당선됐다. 투표율 미달로 투표 기간을 하루 연장한 끝에 과반 투표율을 채웠다.(사진)오늘(27일) 우리 대학 중앙선거관리위원회(중선관위)에 따르면 지난 24일부터 27일까지 나흘간 진행된 이번 선거에서 유권자 19,152명 중 10,174명이 투표해 53.12%의 투표율을 기록했다. 정후보 장문석(사회학, 22), 부후보 설윤(경제학, 21)으로 구성된 ‘전진’ 선본은 찬성 7574표(득표율 74.4%)를 얻어 내년 총학생회장단으로 활동하게 됐다.이",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.226419+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "ab9e9ae4f7aa23c1871b",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:59.227681+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "'몰래 촬영' 징계 덮은 중선관위·후보들, 당선 직후 드러나",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39887",
-      "summary": "제59대 총학생회장단 선거에서 기호 2번 ‘P:AGE’ 선거운동본부(선본)가 상대 선본 사무실을 몰래 촬영해 ‘선본 해산’ 조치에 해당하는 경고 3회를 받았지만, 중앙선거관리위원회(중선관위)가 이를 자진사퇴로 처리하고 양측 후보와 함께 숨긴 사실이 뒤늦게 드러났다. 당초 은폐 결정에 동의했던 기호 1번 ‘전진’ 선본은 이후 몰래 촬영된 사무실 내부 정보가 자신들을 겨냥한 정치적 의혹 제기에 활용됐다고 의심하면서 당선 직후 관련 사실을 공개했다.",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.226365+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "a9f8d4d8b9dd4b540a3d",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:59.227615+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "부후보 없어 대학원 총학 선거 연기",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39893",
-      "summary": "우리 대학 2027학년도 일반대학원 총학생회 선거가 후보자 등록 요건을 채우지 못해 열흘 넘게 연기됐다. 대학원 총학생회 선거 일정에 차질이 생긴 것은 2022·2023학년도에 이어 세 번째다.",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.225935+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "480a05f8c802bda0a338",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:59.227268+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "부산대 총학 “삼권분립 수호해야”",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39926",
-      "summary": "우리 대학 총학생회 중앙운영위원회(이하 중운위)가 헌정사상 처음으로 가결된 대법원장 탄핵소추안과 관련해 삼권분립 수호를 촉구하는 성명을 발표했다. 중운위는 국회와 사법부, 헌법재판소 등 모든 국가기관에 헌법이 정한 본분으로 돌아갈 것을 요구했다.",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.225519+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "9bb3d21e0031d5c295d9",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:59.226894+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "탄핵 두고 엇갈린 부산대 학생사회··· ‘의견 물었나’",
-      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39936",
-      "summary": "대법원장 탄핵소추를 두고 우리 대학 학생 사회의 목소리가 엇갈리고 있다. 총학생회 성명과 정문 앞 시국선언이 각각 다른 입장을 낸 가운데, 양쪽 모두를 향해 학생 의견을 대변하지 못한다는 비판이 나온다.",
-      "image_url": "https://cdn.channelpnu.pusan.ac.kr/image/logo/toplogo_20230202014037.png",
-      "source": "채널PNU",
-      "published_at": "2026-12-18T03:33:59.225452+00:00",
-      "matched_query": "",
-      "feed": "채널PNU",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "부산대학교"
-      ],
-      "id": "a7233c55f6ecbf16861d",
-      "category": "인권·갈등",
-      "collected_at": "2026-12-18T03:33:59.226831+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "투명성·소통 내세운 세종총학 ‘FLOW’, 학내 시선은",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51919",
-      "summary": "기존 공약 잇고 학내 소통 강화오송역 셔틀·응시료 지원 등 추진“실효성 따져 학생 체감 높여야” 7년 만에 경선으로 치러진 제39대 세종총학생회장 선거에서 선거운동본부(이하 ‘선본’) ‘FLOW(정후보=주서린)’가 83표차로 당선됐다. 세종총학생회장 당선자 주서린(공정대 통일외교23) 씨는 “쉽지 않은 경선이었던 만큼 학우분들이 믿어주신 대로 공약을 성실히 이행하겠다”고 밝혔다. 새 학생회 출범을 앞두고 세종캠 학생들에게 주요 공약에 대한 견해와 차기 학생회에 바라는 점을 물었다.선본 ‘FLOW’는 명절 귀향버스 정례화와 오송역 직",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.340989+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "a1974f947648ba0d6651",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.342660+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "세종총학 선본 ‘FLOW’ 당선 … 3개 단과대도 새 학생회 출범",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51921",
-      "summary": "총학 최종 투표율 43.3% 기록경선서 83표차로 ‘FLOW’ 승리단과대 단독 출마 선본 모두 당선 세종총학생회 중앙선거관리위원회(위원장=서예원)가 주관한 세종캠퍼스 총학생회장단 및 단과대학 학생회 선거가 23일부터 25일까지 3일간 진행됐다. 총학생회장단 선거에서는 선거운동본부(이하 ‘선본’) ‘FLOW(정후보=주서린)’가 당선됐으며 과기대·글비대·공정대에서도 각각 당선자가 나왔다.올해 제39대 세종총학생회장 선거의 최종 투표율은 43.3%로, 개표 가능 투표율 37%를 넘었다. 선본 ‘FLOW’는 전체 2803표 중 1339표(",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.340861+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "5c8212300cdfdb0ac1a2",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.342410+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[석탑춘추] 집(集)",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51946",
-      "summary": "○… 서울총학생회장단 선거가 또다시 무산됐소. 올해 3월과 마찬가지로 세칙을 위반해 후보 자격이 박탈됐다니, 호형들을 대표하겠다는 이들이 규정 숙지에 너무 소홀했던 건 아닌가 싶소. 허나 호형들이 표 한 장 못던졌는데, 후보자가 번번이 규칙에 발목 잡혀 낙마하는 모양새도 퍽 우습소. 이러다 두꺼운 규정집에 겁먹어 출마를 망설이는 호형들이 생길까 걱정이오. 다음에 도전장을 내밀 호형은 공약집 못지않게 규정집에도 공을 들여야겠구려. ○… 세종캠에서는 7년 만의 경선 끝에 새 총학생회장단이 선출됐소. 전임은 셔틀버스 노선 확충에 실패했는",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.340365+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "d06d743322ead3e356b8",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341916+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[사설] 총장 선출에 학생 몫 늘려야",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51960",
-      "summary": "캠퍼스가 총장 뽑기에 한창이다. 24일 교수의회 예비심사 전임교원 투표로 10명의 예비 후보 중 6명이 본선에 올랐다. 다음 달이면 총장후보자추천위원회(총추위)가 이들 중 3명을 추리고, 이후 법인 이사회가 1명을 골라 차기 총장으로 선임하면 제22대 총장이 탄생한다.총장직에는 교원 임용과 예산 편성, 학사 운영까지 대학의 막대한 권한이 부여된다. 하지만 학생들은 놀랍도록 무관심한 태도로 일관하고, 총장 선거가 진행 중이라는 사실조차 모르는 이도 허다하다. 심지어 서울총학의 총장선거대응위원회 SNS 계정 팔로워 수는 70명 남짓으로",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.340066+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "17fcd20863e998db36b7",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341669+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "학생 검증대 앞에 선 총장 후보 6인 … 기숙사는? 등록금은?",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51986",
-      "summary": "계열별 교원 격차 해결에 입 모았지만임기 내 등록금 동결 약속은 없어10일부터 이틀간 서울캠 학생 투표 제22대 총장선거 후보자 학생 간담회가 서울총학 중앙비상대책위원회(위원장=이지민, 이하 ‘중비대위’)와 일반대학원 총학생회(회장=조은영, 이하 ‘원총’) 주최로 7일 18시 고려대 서울캠퍼스 백주년기념삼성관 국제원격회의실에서 열렸다. 간담회는 후보자 기조 발언 이후 △공통 주제별 후보자 발언 △학생 총장후보자추천위원 질의 △학내 언론사 질의 △현장 질의 순으로 진행됐다.간담회에서는 교원 임용에서의 계열별 격차 문제가 주요하게 다뤄",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339894+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "43a09aa5e0cb56f96d85",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341525+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 고려대 총장 선거 학생 투표 상위 3인에 김동원·정승환·유병현",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51990",
-      "summary": "어제(10일)부터 이틀간 열린 제22대 고려대 총장 선거 서울캠 학생 투표 결과 김동원·정승환·유병현 후보자(득표순)가 상위 3인으로 선정됐다. 개표는 오늘(11일) 오후 10시 30분부터 서울캠퍼스 한투스퀘어 학생회관 총학생회실에서 진행됐다. 김동원 후보자가 전체 4789표 중 1546표(32.28%)를 얻어 1위를 차지했고, 정승환 후보자(17.5%), 유병현 후보자(16.04%), 김세용 후보자(14.85%), 박종훈 후보자(12.3%), 김재욱 후보자(7.04%)가 뒤를 이었다. 최종 투표율은 16.73%를 기록했다.",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339865+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "5b12b6196317e0a40d83",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341480+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 서울총학, 대법원장 탄핵소추안 가결에 17일 학생총회 연다",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51992",
-      "summary": "학생총회가 오는 17일 오후 6시 30분 고려대 서울캠퍼스 중앙광장에서 열린다. 안건으론 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’, ‘결의 안건의 결과에 따른 후속 행동의 전반적 사항을 중앙운영위원회로 위임하는 것에 관한 건’이 상정된다.제22차 서울총학생회 중앙비상대책위원회(위원장=이지민) 임시 회의에서 ‘긴급한 사항에 따른 학생총회 소집에 관한 건’이 만장일치로 가결됐다. 대표 소집 요구인 임영웅(사범대 국교21) 씨가 지난 11일부터 15일까지 주도한 학생총회 소집 연서명에 학부생 758명이 참여했으며, 이 중",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339838+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "a94a26a9e93c3b502e97",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:56.341436+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "서울총학, 2년만에 학생총회 소집 … 2000명 넘어야 개의",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51998",
-      "summary": "고려대 서울총학생회 중앙비상대책위원회(위원장=이지민)가 오늘(17일) 오후 6시 30분 고려대 서울캠퍼스 중앙광장에서 학생총회(의장=이지민)를 소집했다. 조희대 대법원장 탄핵소추안 통과에 대한 학생 사회의 입장과 후속 대응을 논의하기 위해서다. 학부생 연서명에 따른 학생총회 소집은 15년 만이다. 학생총회가 열리기 위해서는 학부생 2000명 이상이 출석해야 하며, 참석자 과반이 찬성해야 안건이 통과된다. 총회 개의 시 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’, ‘결의 안건의 결과에 따른 후속 행동의 전반적인 사항을",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339780+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "5a6a8dac7125a73bd493",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341366+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "학생총회 개의는 아직",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52000",
-      "summary": "고려대 서울캠퍼스 중앙광장에서 학생들이 학생총회 개의를 기다리고 있는 모습. 오후 8시 30분 기준 출석 인원은 773명으로 개의까지 1227명이 더 필요한 상황이다. 회의진행세칙에 따라 공고된 회의 시작 시각으로부터 2시간이 지나도록 개의 정족수가 충족되지 않아 의사조정위원회(의장=이지민)가 열렸다. 의사조정위원회는 오후 10시 30분까지 정족수 충족을 기다린 뒤 학생총회 개의 여부를 재논의하기로 했다.",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339751+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "d1b51518e3e0ff5b88ca",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:56.341321+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[영상] 고려대 학생총회 정족수 미달 … 오후 10시 30분까지 기다리기로",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52001",
+      "title": "'조희대 탄핵'에 똘똘 뭉친 대학가…서울대도 학생총회 예고",
+      "url": "https://www.hankyung.com/article/2026121896927",
       "summary": "",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339725+00:00",
+      "image_url": "",
+      "source": "한국경제",
+      "published_at": "2026-12-18T10:53:20+00:00",
       "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "c90fb54be7deab90999f",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:56.341278+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 학생총회 1532명 출석… 정족수 충족까지 기다리기로",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52002",
-      "summary": "이지민 서울총학 중앙비상대책위원장은 별도의 재논의 없이 개의 정족수인 2000명을 기다리기로 18일 0시 밝혔다. 이 중비대위장은 “정족수 충족까지 얼마 남지 않은 만큼 의사조정위원회의 논의 없이 계속해서 기다리겠다\"고 말했다.18일 0시 기준 출석 인원은 1532명으로 개의 정족수까지 468명이 남았다. 17일 오후 10시 30분 집계 인원 1011명 보다 521명 늘었다. 앞서 의사조정위원회(의장=이지민)는 17일 오후 8시 30분과 오후 10시 30분 두 차례 회의를 열고 정족수 충족을 기다리기로 결정했다. 당초 학생총회 공고",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339708+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "76a2968c342ebea69e82",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:56.341244+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 학생총회 6시간 34분 만에 개의 … 2151명 모여",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52003",
-      "summary": "대법원장 탄핵소추안 가결에 대한 규탄 결의와 후속 행동을 논의하고자 17일 소집된 학생총회가 18일 오전 1시 4분 고려대 서울캠퍼스 중앙광장에서 개의했다. 당초 소집 공고 시각인 17일 오후 6시 30분으로부터 6시 34분 만에 출석 인원이 2151명에 달해 개의 정족수 2000명을 충족했다. 학생총회에는 안건으로 ‘대법원장 탄핵소추안 통과에 대한 규탄 결의에 관한 건’과 ‘결의 안건의 결과에 따른 후속 행동의 전반적 사항을 중앙운영위원회로 위임하는 것에 관한 건’이 상정됐다. 각 안건은 설명과 질의응답, 찬반 토론을 거쳐 표결에",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339674+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "e9b9c22848061bbdd281",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:56.341194+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "6시간 끝에 열린 학생총회 … “사법부 독립 외면한 탄핵소추 규탄한다”",
-      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52005",
-      "summary": "추위에도 2151명 중앙광장서 모여규탄 결의·후속 행동 위임 가결학생총회 불참 촉구 시위도“탄핵 찬반 넘어 열린 공론장” 고려대 학생총회(의장=이지민)가 소집 공고 시각으로부터 6시간 34분 만인 18일 오전 1시 4분 서울캠퍼스 중앙광장에서 열렸다. 조희대 대법원장 탄핵소추안 통과에 대한 규탄 결의와 후속 행동의 중앙운영위원회 위임 안건이 모두 가결됐다. 이지민 서울총학 중앙비상대책위원장의 임기가 18일 종료됨에 따라 김태준 전 정경대 학생회장이 19일부터 중비대위장을 맡아 후속 대응을 이어갈 예정이다. 두 차례 대기 연장 ⋯ 오",
-      "image_url": "https://cdn.kunews.ac.kr/image/logo/logo.svg",
-      "source": "고대신문",
-      "published_at": "2026-12-18T03:33:56.339615+00:00",
-      "matched_query": "",
-      "feed": "고대신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "고려대학교"
-      ],
-      "id": "a35b6538e0e631c12e22",
-      "category": "의결·자치",
-      "collected_at": "2026-12-18T03:33:56.341139+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[과기대 선본 'D:ream'] 소통창구 상시 운영으로 실질적인 변화 만들겠다",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33737",
-      "summary": "25일(수)부터 27(금)일 치러지는 제2대 과학기술대학(아래 과기대) 선거에 선거운동본부(아래 선본) 이 단독으로 출마했다. 우리신문사는 지난 18일 의 정후보 김지영(환에공·25, 아래 김)씨, 부후보 원가은(패키징·25, 아래 원)씨를 만났다. 학생들의 바람을 모아 함께 만드는 변화과기대 선본 인터뷰 Q. 출마 계기가 궁금하다.김: 지난 1년간 학부·단과대 학생회 활동을 통해 학생자치가 대학 생활에 실질적인 변화를 만들 수 있다는 것을 경험했다. 동시에 학과·학부별 정보·참여 기회의",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.520181+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "b56093570b9a09c566a2",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521713+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[신촌·국제캠 선본 ‘WAVE’] 검증된 역량으로 학생사회의 변화 이끄는 ‘실무형 총학’ 만들겠다",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33740",
-      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 가 출마한다. 우리신문사는 지난 18일 의 정후보 차민형(AS·23, 아래 차)씨, 부후보 김현식(신학·24, 아래 김)씨를 만났다. ‘실무형 총학’ 지향…학우들의 일상 속 불편을 구체적인 의제로 Q. 총학 출마 계기는.차: 지난 4년간 학생사회를 지켜보며 학우들의 일상과 학생자치기구 사이에 거리가 있다고 느꼈다. 특히 등록금 인상이 기정사실화된 상황에서도 학생사회가 적극적으로 대응하지 못하는 모습을 보며 학생",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.520069+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "47fc13655ceb15dab081",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521606+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[신촌·국제캠 선본 ‘파란’] 직접 듣고 행동하는 ‘신문고 총학’ 만들겠다",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33746",
-      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 이 출마한다. 우리신문사는 지난 18일 정후보 김민수(정외·24, 아래 민수)씨, 부후보 김도현(경영·25, 아래 도현)씨를 만났다. ‘학생이 주체가 되는 학교’단과대 찾아 요구 모은다 Q. 총학 출마 계기는.민수: 학과 학생회 활동 중 학과 차원에서 해결하기 어려운 문제를 마주했고, 이를 해결하고자 학생자치연구모임 ‘연걸음’을 결성했다. 이후 M6724 버스 증차를 이끌어내고 서대문구 안전협의체 구성 요구안을 전달",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.520034+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "c35cbfa54d6a4d1b73e8",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521561+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[신촌·국제캠 선본 ‘Y-not’] 학생 권익 위해 투쟁도 불사, ‘3.0 버전 총학’ 만들겠다",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33759",
-      "summary": "오는 12월 1일부터 3일까지 치러지는 제58대 총학생회(아래 총학) 선거에 선거운동본부(아래 선본) 이 출마한다. 우리신문사는 지난 18일 정후보 배현주(정외·23, 아래 배)씨, 부후보 이승종(사학·23, 아래 이)씨를 만났다. ‘한계 없는 변화’ 약속…등록금 인상 저지 최우선 과제로 Q. 총학 출마 계기는. 배: ‘모래알 연세’라는 평가에서 벗어나 서로를 돌아보는 공동체를 만들고 싶었다. 연세 공동체는 함께일 때 가장 빛나기에 개인을 넘어 ‘우리’를 위한 총학이 필요하다고 생각했다. Q. 선본명에는",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519977+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "0e9c19fcb0e52c3f89dc",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521515+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "제58대 신촌·국제캠 총학생회 선거, 2년간의 총학 공백 끝낼까",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33757",
-      "summary": "오는 12월 1~3일 신촌·국제캠 제58대 총학생회(아래 총학) 선거가 진행된다. 이번 선거에는 사과대, 국제대 등 5개 단과대에서 세 개의 선본이 출마했다. 네 차례 제58대 총학 선거 불발… 2년간 이어진 비상대책위원회 체제 중앙선거관리위원회(아래 중선관위)에 따르면 지난 18일 입후보 등록이 마감됐다. ▲선거운동본부(아래 선본) (정후보 김민수(정외·24)·부후보 김도현(경영·25)씨) ▲선본 (정후보 배현주(정외·23)·부후보 이승종(사학·23)씨) ▲선본 (정후보 차민형(AS·23)· 부후보",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519946+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "ed830216a8806adfcb25",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521469+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "제58대 신촌캠 정책토론회, 세 선본 ‘정책 청사진’ 톺아보니",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33791",
-      "summary": "제58대 총학생회(아래 총학) 선거를 위한 우리대학교의 첫 정책토론회에서는 등록금심의위원회(아래 등심위) 구조를 개편하기 위한 해법을 두고 선거운동본부(아래 선본) 간의 공방이 벌여졌다. 선본 (정후보 배현주(정외·23)씨, 부후보 이승종(사학·23)씨)은 등심위 내 학생위원 비율 확대를 통한 현행 심의 구조의 개선을 강조했다. 반면, 선본 (정후보 차민형(AS·23)씨, 부후보 김현식(신학·24)씨)는 심의 자료 배포 기한 확대 및 등록금 대응 실무협의체 구성을 공약으로 제시했다. 양 선본은 상대 선본이 제",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519390+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "ced42368b2b7f01eeb50",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.521017+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "제58대 국제캠 정책토론회, 이동권 확대·집회 가이드라인에 대한 우려 제기돼",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33787",
-      "summary": "제58대 총학생회(아래 총학) 선거를 위한 국제캠 정책토론회에서는 학생들의 권리 보장과 학내외 구성원 간 이해관계를 둘러싼 질의가 이어졌다. 선거운동본부(아래 선본) (정후보 차민형(AS·23)씨, 부후보 김현식(신학·24)씨)에 대해서는 ‘캠퍼스 내 집회 가이드라인 마련’ 공약이 헌법에서 보장하는 집회의 자유를 침해할 수 있다는 우려가 제기됐다. 선본 (정후보 배현주(정외·23)씨, 부후보 이승종(사학·23)씨)에 대해서는 국제캠 인근 광역버스 추가 정차가 기존 인천 시민들의 교통 부담을 가중시킬 수 있다는",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519361+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "7b4b0b151ba0b594d4f4",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520959+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "등록금 인상 대응부터 이수학점 포기제까지… 세 선본 공약 살펴보니",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33795",
-      "summary": "오는 12월 1일(화)부터 시작되는 제58대 총학생회(아래 총학) 선거에 출마한 세 선거운동본부(아래 선본)( · · )는 공통적으로 등록금 인상에 대한 총학 차원의 적극적인 대응과 ‘이수학점 포기제’를 추진한다고 밝혔다. 세 개의 선본은 이러한 공통 공약과 함께 선본별 정책자료집을 지난 22일 배포했다. 우리신문사는 학생들이 세 선본의 공약을 쉽게 이해하고 비교할 수 있도록 각 정책자료집을 토대로 학생들의 관심이 높은 학사제도 개선과 신촌·국제캠 생활 관련 주요 공약을 분석했다. 주요 공약인 등록금 인상",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519332+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "da6c3847b792f2f8af56",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520913+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[총학 선거 기획] 코앞으로 다가온 총학생회 선거... 학생들이 선본에 바라는 점은?",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33809",
-      "summary": "지난 2년여 동안 우리대학교 총학생회의 빈자리는 비상대책위원회 체제로 채워져 왔습니다. 이번 선거에는 총 세 선거운동본부가 출마했습니다. 2024년 이후 2년 만에 총학생회가 새롭게 출범할 수 있을지 학내 구성원들의 이목이 쏠리고 있습니다. 우리신문사는 지난 17일 백양로로 나가 학우들이 새 총학생회에 바라는 점을 들어봤습니다. 이에 대해 각 선거운동본부는 어떻게 학우들에게 확신을 주고자 하는지 직접 물었습니다. 취재·영상·나레이션 하승민 기자new_min@yonsei.ac.kr취재·영상 김찬서 기자new_gaze@yonsei.ac",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519178+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "b3467f09e6e6b140cbf5",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520775+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] [신촌·국제캠] 'Y-not’ 경고 3회 누적으로 선본 자격 박탈",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33816",
-      "summary": "제58대 총학생회(아래 총학) 선거를 5시간여 앞두고 선거운동본부(아래 선본) 이 경고 3회 누적으로 후보 자격을 상실했다. 30일(월) 22시 50분 개회한 '중앙운영위원회(아래 중운위) 제18차 임시회의’(아래 18차 임시회)에서 ‘제58대 총학 선본 자격 박탈 논의의 안’이 가결되면서다. 은 2027학년도 총학 선거 기간 중 ▲경고 3회 ▲주의 1회 ▲구두주의 1회를 받은 바 있다. 주의는 ▲시행세칙 협의사항 미준수로 2회 ▲세칙사항 미준수로 1회 ▲허위사실 기재로 2회(구두주의 6회 누",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519148+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "95528c2a5cb4a9cfcd6c",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520729+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "‘Y-not’ 선본 자격 박탈··· 중운위 심의 과정 살펴보니",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33819",
-      "summary": "제58대 총학생회(아래 총학) 선거운동본부(아래 선본) (정후보 배현주(정외·23)씨·부후보 이승종(사학·23)씨)이 30일(월) ‘중앙운영위원회(아래 중운위) 제18차 임시회의’에서 선본 자격을 박탈당했다. 「총학 선거 및 학생총투표에 관한 세칙」(아래 선거시행세칙) 제111조 제1호에 따르면 선본이 경고 3회를 받은 경우 중운위는 중앙선거관리위원회(아래 중선관위)의 심의를 거쳐 해당 선본의 자격을 박탈할 수 있다. <Y-n",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519113+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "3e9f5556b27725917870",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520681+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 제58대 총학 선거, 투표율 미달로 선거 무산",
-      "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33821",
-      "summary": "제58대 총학생회(아래 총학) 선거가 투표율 미달로 무산됐다. 당초 투표 마감 일시였던 지난 3일 오후 7시 기준 투표율이 32.62%에 그치자, 선거관리위원회는 투표 기간을 7일까지 최대한 연장했다. 그러나 연장 마감일인 7일 24시 기준 최종 투표율은 44.75%로, 개표 성사 기준인 50%를 넘기지 못했다.이번 선거는 세 선거운동본부의 출마로 2024학년도 이후 약 2년 만의 총학 출범에 대한 기대를 모았으나, 결국 총학의 공백을 해소하지 못했다. 이에 오는 2027학년도 1학기 보궐선거 이전까지 총학 비상대책위원회 체제가 지",
-      "image_url": "https://cdn.chunchu.yonsei.ac.kr/image/logo/toplogo_20210429114341.png",
-      "source": "연세춘추",
-      "published_at": "2026-12-18T03:33:53.519063+00:00",
-      "matched_query": "",
-      "feed": "연세춘추",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "연세대학교"
-      ],
-      "id": "15a4f86717aff890b5a1",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:53.520631+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "학생이 묻고 국회의원이 답한 '이공계 교육·연구 정책 간담회'",
-      "url": "http://www.snunews.com/news/articleView.html?idxno=35877",
-      "summary": "지난 25일(수) 자연대(500동) 목암홀에서 ‘황정아 국회의원 초청 이공계 교육·연구 정책 간담회’가 열렸다. 제43대 자연대 학생회 「파람」과 총학생회 대학행정자치연구위원회(대자연)가 공동 주최·주관한 이번 간담회는 이공계 학생과 연구자가 현장에서 겪는 문제를 정책 개선안으로 정리해 국회에 전달하고자 마련됐다. 자연대 배성원 학생회장(물리천문학부·24)은 “과학기술 정책은 연구 환경과 진로에 큰 영향을 미치지만 정책 결정 과정에는 이공계 구성원의 요구가 충분히 반영되지 않고 있다”며 “이번 간담회를 통해 현장의 문제를 구체적인",
-      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
-      "source": "대학신문",
-      "published_at": "2026-12-18T03:33:49.108323+00:00",
-      "matched_query": "",
-      "feed": "대학신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "feed": "한국경제",
+      "publisher_group": "official_media",
       "universities": [
         "서울대학교"
       ],
-      "id": "ccc434ab38fd4e7ea522",
+      "id": "9e9f9b49dcfa982e5274",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:33.007687+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "서울대도 학생총회 소집 요건 충족…대학가 움직임 확산(종합)",
+      "url": "https://www.google.com/search?q=%22%EC%84%9C%EC%9A%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EC%86%8C%EC%A7%91+%EC%9A%94%EA%B1%B4+%EC%B6%A9%EC%A1%B1%E2%80%A6%EB%8C%80%ED%95%99%EA%B0%80+%EC%9B%80%EC%A7%81%EC%9E%84+%ED%99%95%EC%82%B0%28%EC%A2%85%ED%95%A9%29%22+%EB%89%B4%EC%8A%A41",
+      "summary": "서울대도 학생총회 소집 요건 충족…대학가 움직임 확산(종합) 뉴스1",
+      "image_url": "",
+      "source": "뉴스1",
+      "published_at": "2026-12-18T10:37:37+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "5320c2675dbf7aaa8b5d",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866938+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "대학가 '대법원장 탄핵 규탄' 확산…고대 이어 서울대도 학생총회",
+      "url": "https://www.google.com/search?q=%22%EB%8C%80%ED%95%99%EA%B0%80+%27%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5+%ED%83%84%ED%95%B5+%EA%B7%9C%ED%83%84%27+%ED%99%95%EC%82%B0%E2%80%A6%EA%B3%A0%EB%8C%80+%EC%9D%B4%EC%96%B4+%EC%84%9C%EC%9A%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%22+%EC%95%84%EC%8B%9C%EC%95%84%EA%B2%BD%EC%A0%9C",
+      "summary": "대학가 '대법원장 탄핵 규탄' 확산…고대 이어 서울대도 학생총회 아시아경제",
+      "image_url": "",
+      "source": "아시아경제",
+      "published_at": "2026-12-18T10:36:26+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "eb086bae33086924a18f",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866845+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "오늘의 SBS 8뉴스 예고 (12월 18일)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900023&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "오늘 에서는▶ 고려대 2년 만에 학생총회...새벽 '조희대 탄핵 규탄' 결의안 채택▶ 대학가…",
+      "image_url": "https://img.sbs.co.kr/newimg/news/20250721/202093471.jpg",
+      "source": "SBS 뉴스",
+      "published_at": "2026-12-18T10:36:22+00:00",
+      "matched_query": "",
+      "feed": "SBS 뉴스",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "5d5ff2d58e52db6275c8",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:22.555175+00:00",
+      "link_type": "publisher_direct"
+    },
+    {
+      "title": "경희대·시립대·한국외대 총학 \"조희대 탄핵소추 권력분립 문제의식 확인\"",
+      "url": "https://www.news1.kr/society/incident-accident/6392118",
+      "summary": "경희대·시립대·한국외대 총학 \"조희대 탄핵소추 권력분립 문제의식 확인\" 뉴스1",
+      "image_url": "",
+      "source": "뉴스1",
+      "published_at": "2026-12-18T10:19:08+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울시립대학교"
+      ],
+      "id": "aa3db4caf3e594ab0e53",
       "category": "기타",
-      "collected_at": "2026-12-18T03:33:49.109610+00:00",
+      "collected_at": "2026-12-18T17:14:06.836420+00:00",
       "link_type": "publisher_direct"
     },
     {
-      "title": "다가올 80년을 기약하며, 굿바이 2026 서울대",
-      "url": "http://www.snunews.com/news/articleView.html?idxno=35895",
-      "summary": "올해 개교 80주년을 맞은 서울대에는 많은 일이 있었다. 총학생회(총학) 선거가 세 차례 무산되며 2026 총학 단과대학생회장연석회의(연석회의) 체제가 이어졌고, SNU 커먼즈(SNU Commons) 조성과 관악학생생활관(관악사) 재건축을 둘러싼 변화도 있었다. 여름에 시작된 제29대 총장 선출은 마무리를 앞두고 있다. 대학신문은 2026년 서울대의 한 해를 되돌아봤다. 총학생회 없는 학생사회, 연석회의 1년◇세 차례 무산된 총학 선거=제65대 총학 선거는 지난해 11월 선거와 올해 3월 재선거, 지난달 3차 선거까지 세 차례 모두",
-      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
-      "source": "대학신문",
-      "published_at": "2026-12-18T03:33:49.108213+00:00",
-      "matched_query": "",
-      "feed": "대학신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "title": "해방정국 동아일보 오보와 내란청산 과정 고려대 총학생회 의결",
+      "url": "https://www.google.com/search?q=%22%ED%95%B4%EB%B0%A9%EC%A0%95%EA%B5%AD+%EB%8F%99%EC%95%84%EC%9D%BC%EB%B3%B4+%EC%98%A4%EB%B3%B4%EC%99%80+%EB%82%B4%EB%9E%80%EC%B2%AD%EC%82%B0+%EA%B3%BC%EC%A0%95+%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C+%EC%9D%98%EA%B2%B0%22+%EB%AF%B8%EB%94%94%EC%96%B4%ED%94%BC%EC%95%84",
+      "summary": "해방정국 동아일보 오보와 내란청산 과정 고려대 총학생회 의결 미디어피아",
+      "image_url": "",
+      "source": "미디어피아",
+      "published_at": "2026-12-18T10:18:29+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
       "universities": [
-        "서울대학교"
+        "고려대학교"
       ],
-      "id": "a41cb222f5ad9e8afa14",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:49.109495+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "턱없이 부족하지만 좋아해요",
-      "url": "http://www.snunews.com/news/articleView.html?idxno=35853",
-      "summary": "서울대 1년 기획을 위해 올 한 해 발행된 대학신문 기사들을 펼쳐 봤다. 뉴미디어부로 입사해 마지막 기사를 영상이 아닌 2면짜리 기획 기사로 마무리하게 될 줄은 몰랐다. 이번 학기 부편집장으로 일하며 모든 기사를 꼼꼼히 읽었는데도 다시 보니 새삼스러웠다. 익숙한 기사마다 취재 뒷이야기와 당시의 기억이 하나둘 떠올랐다.올해 서울대에는 많은 일이 있었다. 총학생회(총학) 선거가 세 차례 무산돼 2026 총학 단과대학생회장연석회의가 학생사회를 이끌었고, 캠퍼스에서는 행정관과 학생회관을 포함한 크고 작은 공사가 이어졌다. 개교 80주년을",
-      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
-      "source": "대학신문",
-      "published_at": "2026-12-18T03:33:49.107916+00:00",
-      "matched_query": "",
-      "feed": "대학신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울대학교"
-      ],
-      "id": "8b159b79249d9e0a56eb",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:49.109259+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "[속보] 연운위, 대법원장 탄핵소추 관련 성명 발표… 공동 대응·시국선언은 부결",
-      "url": "http://www.snunews.com/news/articleView.html?idxno=35913",
-      "summary": "오늘 오전 8시 37분, 2027 총학생회 단과대학생회장연석회의(연석회의) 제7차 운영위원회(연운위)에서 조희대 대법원장 탄핵소추에 대한 성명문이 재석 14단위의 만장일치로 채택됐다. 지난 10일(목) 국회 본회의에서 대법원장 탄핵소추안이 통과되자, 연운위는 지난 12일부터 세 차례에 걸쳐 임시회의를 열고 성명문 발표 여부와 그 내용을 논의했다.연운위원들은 학생사회 차원의 입장 표명 필요성에 공감하면서도 성명문의 구체적인 방향성을 두고 이견을 보였다. 사법권의 독립이 위축될 가능성에 우려를 표해야 한다는 의견과 탄핵소추의 정당성에",
-      "image_url": "https://cdn.snunews.com/image/logo/s_logo.jpg",
-      "source": "대학신문",
-      "published_at": "2026-12-18T03:33:49.107093+00:00",
-      "matched_query": "",
-      "feed": "대학신문",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "서울대학교"
-      ],
-      "id": "0032a9581913da172ec8",
-      "category": "인권·갈등",
-      "collected_at": "2026-12-18T03:33:49.108618+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "ECC 1번 게이트 24시간 자동 잠금으로 외부인 출입 막는다",
-      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75976",
-      "summary": "ECC 1번 게이트가 12월1일부터 24시간 자동 잠금 조치된다. 기존에는 폐쇄 시간인 오후10시 이전까지 학생증 태깅 없이 자유롭게 드나들 수 있었지만 앞으로는 학생증 태깅이 요구된다. 교내 외부인 출입 관리를 강화하기 위한 조치다.해당 조치는 ECC 보안 수준을 높이기 위해 결정됐다. 제58대 총학생회 스퍼트(스퍼트)가 하반기 정기협의체에서 요구한 사항에 따른 결정이다. 스퍼트는 내일라운지와 맞닿은 1번 게이트에 2번 게이트와 같이 학생증 태깅 후 출입하도록 하는 스피드게이트 설치를 요구한 바 있다. 총무처 총무팀은 1번 게이트",
-      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
-      "source": "이대학보",
-      "published_at": "2026-12-18T03:33:46.676106+00:00",
-      "matched_query": "",
-      "feed": "이대학보",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "이화여자대학교"
-      ],
-      "id": "812d7638702c784e9cda",
+      "id": "844253ac64b2ff6574cb",
       "category": "기타",
-      "collected_at": "2026-12-18T03:33:46.677381+00:00",
+      "collected_at": "2026-12-18T17:14:07.168796+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "서울대 학생총회 요건 충족…대학가 탄핵 반대 확산",
+      "url": "https://www.google.com/search?q=%22%EC%84%9C%EC%9A%B8%EB%8C%80+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EC%9A%94%EA%B1%B4+%EC%B6%A9%EC%A1%B1%E2%80%A6%EB%8C%80%ED%95%99%EA%B0%80+%ED%83%84%ED%95%B5+%EB%B0%98%EB%8C%80+%ED%99%95%EC%82%B0%22+%EC%9E%AC%EA%B2%BD%EC%9D%BC%EB%B3%B4",
+      "summary": "서울대 학생총회 요건 충족…대학가 탄핵 반대 확산 재경일보",
+      "image_url": "",
+      "source": "재경일보",
+      "published_at": "2026-12-18T10:11:08+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교"
+      ],
+      "id": "7588ed63736f2900dfac",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.867281+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "대학가 '탄핵소추 규탄' 공동행동 확산…서울대도 학생총회(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218133552004",
+      "summary": "(서울=연합뉴스) 이민영 기자 = 18일 새벽 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄안이 의결된 데 이어 서울대에서도 소집 정족수를 ...",
+      "image_url": "https://img.yna.co.kr/photo/cms/2024/10/02/14/PCM20241002000014990_P2.jpg",
+      "source": "연합뉴스",
+      "published_at": "2026-12-18T09:45:41+00:00",
+      "matched_query": "",
+      "feed": "연합뉴스",
+      "publisher_group": "official_media",
+      "universities": [
+        "서울대학교",
+        "고려대학교"
+      ],
+      "id": "bf10e4e2665e04966d83",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:20.068039+00:00",
       "link_type": "publisher_direct"
     },
     {
-      "title": "[FROM 편집국] 처음과 같은 마음으로",
-      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75986",
-      "summary": "안녕하세요, 독자 여러분. 이대학보 편집국장 박희원입니다. 시작과 끝이 맞닿는 연말을 향해 가고 있습니다. 편집국장의 이름으로 독자 여러분께 건네는 마지막 글을 씁니다. 이대학보에게 연말은 선거의 다른 말과도 같습니다. 선거 때면 대학이 사회의 축소판이라는 것을 크게 실감합니다. 총학생회를 비롯한 각 단위 학생회 투표율은 매해 개표 요건을 겨우 넘깁니다. 정치에 무관심해진 우리 사회와 꼭 닮은 모습입니다. 물론 저조한 관심은 시민 개인, 학생 개인의 탓만이 아닙니다. 이들을 무관심하게 만든 건 아무리 목소리를 내도 변하지 않는 사회",
-      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
-      "source": "이대학보",
-      "published_at": "2026-12-18T03:33:46.675680+00:00",
-      "matched_query": "",
-      "feed": "이대학보",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "title": "고려대 이어 서울대도 학생총회 추진…30여개 대학 모여 ‘공동행동’ 움직임",
+      "url": "https://www.google.com/search?q=%22%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%9D%B4%EC%96%B4+%EC%84%9C%EC%9A%B8%EB%8C%80%EB%8F%84+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EC%B6%94%EC%A7%84%E2%80%A630%EC%97%AC%EA%B0%9C+%EB%8C%80%ED%95%99+%EB%AA%A8%EC%97%AC+%E2%80%98%EA%B3%B5%EB%8F%99%ED%96%89%EB%8F%99%E2%80%99+%EC%9B%80%EC%A7%81%EC%9E%84%22+%EB%8F%99%EC%95%84%EC%9D%BC%EB%B3%B4",
+      "summary": "고려대 이어 서울대도 학생총회 추진…30여개 대학 모여 ‘공동행동’ 움직임 동아일보",
+      "image_url": "",
+      "source": "동아일보",
+      "published_at": "2026-12-18T08:09:00+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
       "universities": [
-        "이화여자대학교"
+        "서울대학교",
+        "고려대학교"
       ],
-      "id": "94c7a9c9c6659d29ba54",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:46.677043+00:00",
+      "id": "db130bc1ed6bf9239af1",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866390+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "'4.3의 후에 제주대 총학생회', 41년만에 그 뜻 기념비로 세우다",
+      "url": "https://www.google.com/search?q=%22%274.3%EC%9D%98+%ED%9B%84%EC%97%90+%EC%A0%9C%EC%A3%BC%EB%8C%80+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%27%2C+41%EB%85%84%EB%A7%8C%EC%97%90+%EA%B7%B8+%EB%9C%BB+%EA%B8%B0%EB%85%90%EB%B9%84%EB%A1%9C+%EC%84%B8%EC%9A%B0%EB%8B%A4%22+%EC%A0%9C%EC%9D%B4%EB%88%84%EB%A6%AC",
+      "summary": "'4.3의 후에 제주대 총학생회', 41년만에 그 뜻 기념비로 세우다 제이누리",
+      "image_url": "",
+      "source": "제이누리",
+      "published_at": "2026-12-18T07:10:25+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "a89b95bfb4979505b42b",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.168529+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "\"학생들 뜻 극우 세력 활용 불쾌\"…고려대 총학생회, 정치적 이용에 선 그어",
+      "url": "https://www.google.com/search?q=%22%22%ED%95%99%EC%83%9D%EB%93%A4+%EB%9C%BB+%EA%B7%B9%EC%9A%B0+%EC%84%B8%EB%A0%A5+%ED%99%9C%EC%9A%A9+%EB%B6%88%EC%BE%8C%22%E2%80%A6%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%2C+%EC%A0%95%EC%B9%98%EC%A0%81+%EC%9D%B4%EC%9A%A9%EC%97%90+%EC%84%A0+%EA%B7%B8%EC%96%B4%22+JTBC",
+      "summary": "\"학생들 뜻 극우 세력 활용 불쾌\"…고려대 총학생회, 정치적 이용에 선 그어 JTBC",
+      "image_url": "",
+      "source": "JTBC",
+      "published_at": "2026-12-18T07:08:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "f7f9a81f3dea84e060b0",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.168383+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "광주대, 제주서 ‘2027 학생자치기구 리더십캠프’",
+      "url": "https://www.google.com/search?q=%22%EA%B4%91%EC%A3%BC%EB%8C%80%2C+%EC%A0%9C%EC%A3%BC%EC%84%9C+%E2%80%982027+%ED%95%99%EC%83%9D%EC%9E%90%EC%B9%98%EA%B8%B0%EA%B5%AC+%EB%A6%AC%EB%8D%94%EC%8B%AD%EC%BA%A0%ED%94%84%E2%80%99%22+MTN+%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4%EB%B0%A9%EC%86%A1",
+      "summary": "광주대, 제주서 ‘2027 학생자치기구 리더십캠프’ MTN 머니투데이방송",
+      "image_url": "",
+      "source": "MTN 머니투데이방송",
+      "published_at": "2026-12-18T05:59:58+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "e80fa796690100805996",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:08.853625+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "'조희대 탄핵 규탄' 대학가 집단행동 확산 조짐…16개大 총학도 나서",
+      "url": "https://www.newspim.com/news/view/20261218000414",
+      "summary": "'조희대 탄핵 규탄' 대학가 집단행동 확산 조짐…16개大 총학도 나서 뉴스핌",
+      "image_url": "",
+      "source": "뉴스핌",
+      "published_at": "2026-12-18T05:38:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "c9cf97bf1eb979b3dd20",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:06.174364+00:00",
       "link_type": "publisher_direct"
     },
     {
-      "title": "내년 3월 기숙사비심의위원회 신설···학생위원 비율 증가",
-      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76007",
-      "summary": "우리대학이 기숙사비 전담 심의 기구 기숙사비심의위원회를 신설한다. 사생회장과 부회장이 학생위원으로 참여해 사생들의 의견을 전달할 예정이다.기숙사비심의위원회(위원회)는 고등교육법 개정에 따라 2027년 3월1일 구성된다. 고등교육법 제11조의2는 대학이 기숙사비 책정과 납부, 관련 불만 처리 등을 심의하는 위원회를 설치·운영하고 전체 위원의 3할 이상을 학생위원으로 구성하도록 규정하고 있다. 개정안은 3월10일 제정 후 9월11일부터 시행됐다. 위원회는 매년 11월과 12월 사이에 한 차례 기숙사비를 심의할 계획이다. 등록금심의위원회",
-      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
-      "source": "이대학보",
-      "published_at": "2026-12-18T03:33:46.675445+00:00",
-      "matched_query": "",
-      "feed": "이대학보",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
-      "universities": [
-        "이화여자대학교"
-      ],
-      "id": "da993742063bb5121b26",
-      "category": "등록금·교육",
-      "collected_at": "2026-12-18T03:33:46.676820+00:00",
-      "link_type": "publisher_direct"
+      "title": "동대문 청년정책위…대학 총학생회장 등 6명 위촉",
+      "url": "https://www.google.com/search?q=%22%EB%8F%99%EB%8C%80%EB%AC%B8+%EC%B2%AD%EB%85%84%EC%A0%95%EC%B1%85%EC%9C%84%E2%80%A6%EB%8C%80%ED%95%99+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5+%EB%93%B1+6%EB%AA%85+%EC%9C%84%EC%B4%89%22+%EC%84%9C%EC%9A%B8%EC%8B%A0%EB%AC%B8",
+      "summary": "동대문 청년정책위…대학 총학생회장 등 6명 위촉 서울신문",
+      "image_url": "",
+      "source": "서울신문",
+      "published_at": "2026-12-18T05:35:09+00:00",
+      "matched_query": "대학 총학생회 축제 OR 복지 OR 공약",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "7f967f9b5e5a41ec6cfc",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:15.592154+00:00",
+      "link_type": "search_fallback"
     },
     {
-      "title": "[이면에서] 이화의 오늘을 담고 내일을 그리다",
-      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76014",
-      "summary": "1741호와 1742호는 모두 ‘이화여대 총학생회 선거’ 보도를 중요 이슈로 다뤘고, 비교적 객관적으로 보도했다.특히 1741호 1면 ‘제59대 총학생회 선거 D-1···이화인들이 차기 총학생회에 전하는 바람은’과 2면으로 이어진 ‘이화인은 소통하는 총학생회를 바란다’ 기사는 이화여대 유권자들의 의견을 잘 반영했다. 또 2면 ‘‘멈추지 않는 변화’ 내건 선본 이펙트’와 3면 ‘“실제 변화 이끌 수 있도록 책임지겠다”’라는 제목과 정수연 정후보와 황지수 부후보 사진을 좌우 대칭으로 편집한 것은 매우 인상적이었다. 다만 1면 ‘3년째",
-      "image_url": "https://cdn.inews.ewha.ac.kr/image/logo/toplogo_20220512015353.png",
-      "source": "이대학보",
-      "published_at": "2026-12-18T03:33:46.675328+00:00",
-      "matched_query": "",
-      "feed": "이대학보",
-      "thumbnail_type": "university_logo",
-      "publisher_group": "university_press",
+      "title": "[인터뷰] 대학총학포럼 사무처장 \"대학, 시대적 사명에 응답 중\"",
+      "url": "https://www.google.com/search?q=%22%5B%EC%9D%B8%ED%84%B0%EB%B7%B0%5D+%EB%8C%80%ED%95%99%EC%B4%9D%ED%95%99%ED%8F%AC%EB%9F%BC+%EC%82%AC%EB%AC%B4%EC%B2%98%EC%9E%A5+%22%EB%8C%80%ED%95%99%2C+%EC%8B%9C%EB%8C%80%EC%A0%81+%EC%82%AC%EB%AA%85%EC%97%90+%EC%9D%91%EB%8B%B5+%EC%A4%91%22%22+%EC%8B%9C%EC%82%AC%ED%8F%AC%EC%BB%A4%EC%8A%A4",
+      "summary": "[인터뷰] 대학총학포럼 사무처장 \"대학, 시대적 사명에 응답 중\" 시사포커스",
+      "image_url": "",
+      "source": "시사포커스",
+      "published_at": "2026-12-18T05:22:49+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "9c73c7e290b2fbd7fdc6",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.168823+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "‘선배 대자보’에 응답한 “4·3 후예”…제주대 총학, 기념비 세워",
+      "url": "https://www.google.com/search?q=%22%E2%80%98%EC%84%A0%EB%B0%B0+%EB%8C%80%EC%9E%90%EB%B3%B4%E2%80%99%EC%97%90+%EC%9D%91%EB%8B%B5%ED%95%9C+%E2%80%9C4%C2%B73+%ED%9B%84%EC%98%88%E2%80%9D%E2%80%A6%EC%A0%9C%EC%A3%BC%EB%8C%80+%EC%B4%9D%ED%95%99%2C+%EA%B8%B0%EB%85%90%EB%B9%84+%EC%84%B8%EC%9B%8C%22+%ED%95%9C%EA%B2%A8%EB%A0%88",
+      "summary": "‘선배 대자보’에 응답한 “4·3 후예”…제주대 총학, 기념비 세워 한겨레",
+      "image_url": "",
+      "source": "한겨레",
+      "published_at": "2026-12-18T05:07:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "1e6823e2d9bb548195ca",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.168583+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "광주대, 제주에서 ‘2027 학생자치기구 리더십캠프’",
+      "url": "https://www.google.com/search?q=%22%EA%B4%91%EC%A3%BC%EB%8C%80%2C+%EC%A0%9C%EC%A3%BC%EC%97%90%EC%84%9C+%E2%80%982027+%ED%95%99%EC%83%9D%EC%9E%90%EC%B9%98%EA%B8%B0%EA%B5%AC+%EB%A6%AC%EB%8D%94%EC%8B%AD%EC%BA%A0%ED%94%84%E2%80%99%22+%ED%86%A1%ED%86%A1%EB%89%B4%EC%8A%A4",
+      "summary": "광주대, 제주에서 ‘2027 학생자치기구 리더십캠프’ 톡톡뉴스",
+      "image_url": "",
+      "source": "톡톡뉴스",
+      "published_at": "2026-12-18T04:51:00+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "3074ca63df70c1ca853e",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:08.853695+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "[탄핵 시국] 고려대 학생총회 규탄 결의 이어 타 대학 확산 조짐…총학생회 공동행동 설문 착수",
+      "url": "https://www.google.com/search?q=%22%5B%ED%83%84%ED%95%B5+%EC%8B%9C%EA%B5%AD%5D+%EA%B3%A0%EB%A0%A4%EB%8C%80+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%EA%B7%9C%ED%83%84+%EA%B2%B0%EC%9D%98+%EC%9D%B4%EC%96%B4+%ED%83%80+%EB%8C%80%ED%95%99+%ED%99%95%EC%82%B0+%EC%A1%B0%EC%A7%90%E2%80%A6%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C+%EA%B3%B5%EB%8F%99%ED%96%89%EB%8F%99+%EC%84%A4%EB%AC%B8+%EC%B0%A9%EC%88%98%22+%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%9D%B4%EC%BD%94%EB%85%B8%EB%AF%B9",
+      "summary": "[탄핵 시국] 고려대 학생총회 규탄 결의 이어 타 대학 확산 조짐…총학생회 공동행동 설문 착수 글로벌이코노믹",
+      "image_url": "",
+      "source": "글로벌이코노믹",
+      "published_at": "2026-12-18T04:46:06+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
       "universities": [
-        "이화여자대학교"
+        "고려대학교"
       ],
-      "id": "0a7ab538e8a829660891",
-      "category": "선거·조직",
-      "collected_at": "2026-12-18T03:33:46.676696+00:00",
-      "link_type": "publisher_direct"
+      "id": "70460ec649bc99d69b66",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866699+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "고려대 총학, '대법원장 탄핵 규탄' 대학 공동행동 검토…학생총회 후속 대응",
+      "url": "https://www.google.com/search?q=%22%EA%B3%A0%EB%A0%A4%EB%8C%80+%EC%B4%9D%ED%95%99%2C+%27%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5+%ED%83%84%ED%95%B5+%EA%B7%9C%ED%83%84%27+%EB%8C%80%ED%95%99+%EA%B3%B5%EB%8F%99%ED%96%89%EB%8F%99+%EA%B2%80%ED%86%A0%E2%80%A6%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C+%ED%9B%84%EC%86%8D+%EB%8C%80%EC%9D%91%22+%EB%89%B4%EC%8B%9C%EC%8A%A4",
+      "summary": "고려대 총학, '대법원장 탄핵 규탄' 대학 공동행동 검토…학생총회 후속 대응 뉴시스",
+      "image_url": "",
+      "source": "뉴시스",
+      "published_at": "2026-12-18T03:58:40+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "d83c983fbcae2d64caa6",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:07.168451+00:00",
+      "link_type": "search_fallback"
     },
     {
       "title": "민주당 부대변인, “정치적 구호에 속거나 극우세력 현혹되지 말아야”",
@@ -1177,6 +1867,24 @@
       "category": "기타",
       "collected_at": "2026-12-18T03:32:45.356778+00:00",
       "link_type": "publisher_direct"
+    },
+    {
+      "title": "고려대 2년 만에 학생총회…'조희대 탄핵'에 들끓는 대학가",
+      "url": "https://www.google.com/search?q=%22%EA%B3%A0%EB%A0%A4%EB%8C%80+2%EB%85%84+%EB%A7%8C%EC%97%90+%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%E2%80%A6%27%EC%A1%B0%ED%9D%AC%EB%8C%80+%ED%83%84%ED%95%B5%27%EC%97%90+%EB%93%A4%EB%81%93%EB%8A%94+%EB%8C%80%ED%95%99%EA%B0%80%22+%EB%89%B4%EC%8A%A4%ED%86%A0%EB%A7%88%ED%86%A0",
+      "summary": "고려대 2년 만에 학생총회…'조희대 탄핵'에 들끓는 대학가 뉴스토마토",
+      "image_url": "",
+      "source": "뉴스토마토",
+      "published_at": "2026-12-18T03:04:44+00:00",
+      "matched_query": "대학 학생총회 OR 전체학생대표자회의",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [
+        "고려대학교"
+      ],
+      "id": "8be0a180eb7740951ad7",
+      "category": "의결·자치",
+      "collected_at": "2026-12-18T17:14:13.866791+00:00",
+      "link_type": "search_fallback"
     },
     {
       "title": "고려대 총학생회의 대법원장 탄핵반대 선언...“여기서 머물지 말라!”",
@@ -1348,6 +2056,22 @@
       "id": "f6d84f8e919e71d0d4c4",
       "category": "기타",
       "collected_at": "2026-12-18T03:32:49.436118+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "동대문구 청년정책 수립에 대학 총학생회장 참여",
+      "url": "https://www.google.com/search?q=%22%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC+%EC%B2%AD%EB%85%84%EC%A0%95%EC%B1%85+%EC%88%98%EB%A6%BD%EC%97%90+%EB%8C%80%ED%95%99+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5+%EC%B0%B8%EC%97%AC%22+%EC%84%9C%EC%9A%B8%EB%8F%99%EB%B6%81%EC%8B%A0%EB%AC%B8",
+      "summary": "동대문구 청년정책 수립에 대학 총학생회장 참여 서울동북신문",
+      "image_url": "",
+      "source": "서울동북신문",
+      "published_at": "2026-12-18T00:05:50+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "145499e57dd59c7903b4",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.169600+00:00",
       "link_type": "search_fallback"
     },
     {
@@ -3273,6 +3997,22 @@
       "id": "32082c85538e0e4bc448",
       "category": "인권·갈등",
       "collected_at": "2026-12-15T09:18:08.532535+00:00",
+      "link_type": "search_fallback"
+    },
+    {
+      "title": "대학 총학생회공동포럼, 여야에 '대법원장 탄핵' 질의",
+      "url": "https://www.google.com/search?q=%22%EB%8C%80%ED%95%99+%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%EA%B3%B5%EB%8F%99%ED%8F%AC%EB%9F%BC%2C+%EC%97%AC%EC%95%BC%EC%97%90+%27%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5+%ED%83%84%ED%95%B5%27+%EC%A7%88%EC%9D%98%22+YTN",
+      "summary": "대학 총학생회공동포럼, 여야에 '대법원장 탄핵' 질의 YTN",
+      "image_url": "",
+      "source": "YTN",
+      "published_at": "2026-12-15T08:27:00+00:00",
+      "matched_query": "총학생회 OR 총학",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "541cb2339675c8b36339",
+      "category": "기타",
+      "collected_at": "2026-12-18T17:14:07.169532+00:00",
       "link_type": "search_fallback"
     },
     {
@@ -9731,6 +10471,22 @@
       "category": "기타",
       "collected_at": "2026-11-23T23:11:52.323106+00:00",
       "link_type": "publisher_direct"
+    },
+    {
+      "title": "가톨릭관동대, 2027학년도 학생자치기구 선거 13일 투표",
+      "url": "https://www.google.com/search?q=%22%EA%B0%80%ED%86%A8%EB%A6%AD%EA%B4%80%EB%8F%99%EB%8C%80%2C+2027%ED%95%99%EB%85%84%EB%8F%84+%ED%95%99%EC%83%9D%EC%9E%90%EC%B9%98%EA%B8%B0%EA%B5%AC+%EC%84%A0%EA%B1%B0+13%EC%9D%BC+%ED%88%AC%ED%91%9C%22+%EB%8C%80%ED%95%99%EC%A0%80%EB%84%90",
+      "summary": "가톨릭관동대, 2027학년도 학생자치기구 선거 13일 투표 대학저널",
+      "image_url": "",
+      "source": "대학저널",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "matched_query": "대학 학생자치",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "e4d7b8175064294bbe9e",
+      "category": "선거·조직",
+      "collected_at": "2026-12-18T17:14:08.854067+00:00",
+      "link_type": "search_fallback"
     },
     {
       "title": "양유준 제주대 총학생회장 “4·3 선배들의 용기와 정신, 미래 세대에 계승할 것”",
@@ -21188,6 +21944,22 @@
       "link_type": "publisher_direct"
     },
     {
+      "title": "등록금 줄인상 현실화…등심위 파행 등 대학가 갈등 고조",
+      "url": "https://www.google.com/search?q=%22%EB%93%B1%EB%A1%9D%EA%B8%88+%EC%A4%84%EC%9D%B8%EC%83%81+%ED%98%84%EC%8B%A4%ED%99%94%E2%80%A6%EB%93%B1%EC%8B%AC%EC%9C%84+%ED%8C%8C%ED%96%89+%EB%93%B1+%EB%8C%80%ED%95%99%EA%B0%80+%EA%B0%88%EB%93%B1+%EA%B3%A0%EC%A1%B0%22+%EB%89%B4%EC%8B%9C%EC%8A%A4",
+      "summary": "등록금 줄인상 현실화…등심위 파행 등 대학가 갈등 고조 뉴시스",
+      "image_url": "",
+      "source": "뉴시스",
+      "published_at": "2026-01-28T08:00:00+00:00",
+      "matched_query": "대학 등록금 총학생회 OR 등록금심의위원회",
+      "feed": "Google News RSS",
+      "publisher_group": "official_media",
+      "universities": [],
+      "id": "f8b85d0f0300371be645",
+      "category": "등록금·교육",
+      "collected_at": "2026-12-18T17:14:12.225656+00:00",
+      "link_type": "search_fallback"
+    },
+    {
       "title": "사립대 등록금 인상이 ‘뉴 노멀’… ‘깜깜이 등심위’ 개선 과제로",
       "url": "https://www.google.com/search?q=%22%EC%82%AC%EB%A6%BD%EB%8C%80+%EB%93%B1%EB%A1%9D%EA%B8%88+%EC%9D%B8%EC%83%81%EC%9D%B4+%E2%80%98%EB%89%B4+%EB%85%B8%EB%A9%80%E2%80%99%E2%80%A6+%E2%80%98%EA%B9%9C%EA%B9%9C%EC%9D%B4+%EB%93%B1%EC%8B%AC%EC%9C%84%E2%80%99+%EA%B0%9C%EC%84%A0+%EA%B3%BC%EC%A0%9C%EB%A1%9C%22+kmib.co.kr",
       "summary": "사립대 등록금 인상이 ‘뉴 노멀’… ‘깜깜이 등심위’ 개선 과제로 kmib.co.kr",
@@ -21913,22 +22685,6 @@
       "id": "795e9f008a53631ea5bd",
       "category": "인권·갈등",
       "collected_at": "2026-08-04T10:15:16.518923+00:00",
-      "link_type": "publisher_direct"
-    },
-    {
-      "title": "잇따르는 총학생회 선거 무산, 대학 자치의 위기",
-      "url": "https://univalli.com/news/article.html?no=25727",
-      "summary": "잇따르는 총학생회 선거 무산, 대학 자치의 위기 대학알리",
-      "image_url": "",
-      "source": "대학알리",
-      "published_at": "2025-12-18T08:00:00+00:00",
-      "matched_query": "대학 학생자치",
-      "feed": "Google News RSS",
-      "publisher_group": "official_media",
-      "universities": [],
-      "id": "a2d0152ef56a00adc9ca",
-      "category": "선거·조직",
-      "collected_at": "2026-08-18T00:51:08.230258+00:00",
       "link_type": "publisher_direct"
     }
   ]
